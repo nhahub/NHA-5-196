@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 22 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-ParaBank_UI_Regression" class="navigator-link">
+              <span class="suite-name border-failed">ParaBank UI Regression</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>C:\Users\Mega Store\Desktop\Parabank Automation\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-ParaBank_UI_Regression" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-ParaBank_UI_Regression" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">58 methods, 22 failed,   36 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-ParaBank_UI_Regression" class="hide-methods failed suite-ParaBank_UI_Regression"> (hide)</a> <!-- hide-methods failed suite-ParaBank_UI_Regression -->
+                      <a href="#" panel-name="suite-ParaBank_UI_Regression" class="show-methods failed suite-ParaBank_UI_Regression"> (show)</a> <!-- show-methods failed suite-ParaBank_UI_Regression -->
+                    </span>
+                    <div class="method-list-content failed suite-ParaBank_UI_Regression">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testAllAccountsListedInOverview">testAllAccountsListedInOverview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testBalancesUpdatedAfterTransfer">testBalancesUpdatedAfterTransfer</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayAllFieldsEmpty">testBillPayAllFieldsEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayDebitTransactionRecorded">testBillPayDebitTransactionRecorded</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayEmptyAmount">testBillPayEmptyAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testFilterActivityByCredit">testFilterActivityByCredit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testFilterActivityByDebit">testFilterActivityByDebit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.NavigationSearchTest" class="method navigator-link" hash-for-method="testFilterProductCategoryTabs">testFilterProductCategoryTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionByValidDate">testFindTransactionByValidDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionByValidId">testFindTransactionByValidId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionInvalidDateFormat">testFindTransactionInvalidDateFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testLoanDownPaymentExceedingBalance">testLoanDownPaymentExceedingBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testNewAccountInOverview">testNewAccountInOverview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testOpenAccountBelowMinDeposit">testOpenAccountBelowMinDeposit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRecoverLoginValidDetails">testRecoverLoginValidDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.NavigationSearchTest" class="method navigator-link" hash-for-method="testSearchExistingTerm">testSearchExistingTerm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testTotalBalanceCalculation">testTotalBalanceCalculation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferExceedingBalance">testTransferExceedingBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferMinBoundaryAmount">testTransferMinBoundaryAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferNegativeAmount">testTransferNegativeAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferSameFromAndToAccount">testTransferSameFromAndToAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferZeroAmount">testTransferZeroAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-ParaBank_UI_Regression -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-ParaBank_UI_Regression" class="hide-methods passed suite-ParaBank_UI_Regression"> (hide)</a> <!-- hide-methods passed suite-ParaBank_UI_Regression -->
+                      <a href="#" panel-name="suite-ParaBank_UI_Regression" class="show-methods passed suite-ParaBank_UI_Regression"> (show)</a> <!-- show-methods passed suite-ParaBank_UI_Regression -->
+                    </span>
+                    <div class="method-list-content passed suite-ParaBank_UI_Regression">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayEmptyAccountNumber">testBillPayEmptyAccountNumber</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayEmptyPayeeName">testBillPayEmptyPayeeName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayMismatchedAccounts">testBillPayMismatchedAccounts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayNonNumericAccount">testBillPayNonNumericAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testBillPayNonNumericAmount">testBillPayNonNumericAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testDirectUrlAfterLogout">testDirectUrlAfterLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testEmptyRegistrationForm">testEmptyRegistrationForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionByDateRange">testFindTransactionByDateRange</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionByExactAmount">testFindTransactionByExactAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="testFindTransactionNonExistentId">testFindTransactionNonExistentId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testLoanRequestEmptyAmount">testLoanRequestEmptyAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testLoginEmptyFields">testLoginEmptyFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testLoginNonExistentUser">testLoginNonExistentUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testLoginWrongPassword">testLoginWrongPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testOpenAccountDetails">testOpenAccountDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testOpenCheckingAccount">testOpenCheckingAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AccountTest" class="method navigator-link" hash-for-method="testOpenSavingsAccount">testOpenSavingsAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRecoverLoginEmptyForm">testRecoverLoginEmptyForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRecoverLoginUnregisteredUser">testRecoverLoginUnregisteredUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRecoverLoginWrongSSN">testRecoverLoginWrongSSN</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.NavigationSearchTest" class="method navigator-link" hash-for-method="testRedirectProductsHeaderLink">testRedirectProductsHeaderLink</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRegisterEmptySSN">testRegisterEmptySSN</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRegisterEmptyUsername">testRegisterEmptyUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testRegisterMismatchedPasswords">testRegisterMismatchedPasswords</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.NavigationSearchTest" class="method navigator-link" hash-for-method="testSearchNonExistentTerm">testSearchNonExistentTerm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testSuccessfulLogout">testSuccessfulLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferEmptyAmount">testTransferEmptyAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testTransferNonNumericAmount">testTransferNonNumericAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testUpdateContactEmptyFirstName">testUpdateContactEmptyFirstName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testUpdatedContactPersistsAfterRelogin">testUpdatedContactPersistsAfterRelogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.BillPayTest" class="method navigator-link" hash-for-method="testValidBillPayment">testValidBillPayment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.TransferTest" class="method navigator-link" hash-for-method="testValidFundTransfer">testValidFundTransfer</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testValidLoanRequestApproved">testValidLoanRequestApproved</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testValidLogin">testValidLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.AuthTest" class="method navigator-link" hash-for-method="testValidRegistration">testValidRegistration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ParaBank_UI_Regression" title="com.parabank.tests.LoanAndProfileTest" class="method navigator-link" hash-for-method="testValidUpdateContactInfo">testValidUpdateContactInfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-ParaBank_UI_Regression -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-ParaBank_UI_Regression" class="panel ParaBank_UI_Regression">
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.TransactionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionByValidDate">
+                  </a> <!-- testFindTransactionByValidDate -->
+                  <span class="method-name">testFindTransactionByValidDate</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#transactionTable tbody tr:first-child td:first-child&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [617ac9c136e05f229452e55fa6369800, findElement {value=#transactionTable tbody tr:first-child td:first-child, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53600}, goog:processID: 24888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53600/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 617ac9c136e05f229452e55fa6369800
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountDetailsPage.firstTransactionDate(AccountDetailsPage.java:57)
+	at com.parabank.tests.TransactionsTest.testFindTransactionByValidDate(TransactionsTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_38 | TC_072 | Req_020)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionByValidId">
+                  </a> <!-- testFindTransactionByValidId -->
+                  <span class="method-name">testFindTransactionByValidId</span>
+                  <div class="stack-trace">java.lang.AssertionError: A transaction link should exist for the prepared account expected [false] but found [true]
+	at com.parabank.tests.BaseTest.firstTransactionId(BaseTest.java:121)
+	at com.parabank.tests.TransactionsTest.testFindTransactionByValidId(TransactionsTest.java:13)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_37 | TC_067 | Req_019)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionInvalidDateFormat">
+                  </a> <!-- testFindTransactionInvalidDateFormat -->
+                  <span class="method-name">testFindTransactionInvalidDateFormat</span>
+                  <div class="stack-trace">java.lang.AssertionError: Invalid transaction date format should display a validation error expected [true] but found [false]
+	at com.parabank.tests.TransactionsTest.testFindTransactionInvalidDateFormat(TransactionsTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_39 | TC_074 | Req_020)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.AccountTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAllAccountsListedInOverview">
+                  </a> <!-- testAllAccountsListedInOverview -->
+                  <span class="method-name">testAllAccountsListedInOverview</span>
+                  <div class="stack-trace">java.lang.AssertionError: Overview should list every customer account expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testAllAccountsListedInOverview(AccountTest.java:88)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_55 | TC_011 | Req_005)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFilterActivityByCredit">
+                  </a> <!-- testFilterActivityByCredit -->
+                  <span class="method-name">testFilterActivityByCredit</span>
+                  <div class="stack-trace">java.lang.AssertionError: Credit-filtered activity should contain only credit transactions expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testFilterActivityByCredit(AccountTest.java:77)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_20 | TC_019 | Req_008)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFilterActivityByDebit">
+                  </a> <!-- testFilterActivityByDebit -->
+                  <span class="method-name">testFilterActivityByDebit</span>
+                  <div class="stack-trace">java.lang.AssertionError: Debit-filtered activity should contain only debit transactions expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testFilterActivityByDebit(AccountTest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_56 | TC_020 | Req_008)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNewAccountInOverview">
+                  </a> <!-- testNewAccountInOverview -->
+                  <span class="method-name">testNewAccountInOverview</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;38430&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aca5aa205b852b3a3a49854de9e2023a, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;38430&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51850}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51850/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aca5aa205b852b3a3a49854de9e2023a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.AccountTest.testNewAccountInOverview(AccountTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_17 | TC_008 | Req_004)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOpenAccountBelowMinDeposit">
+                  </a> <!-- testOpenAccountBelowMinDeposit -->
+                  <span class="method-name">testOpenAccountBelowMinDeposit</span>
+                  <div class="stack-trace">java.lang.AssertionError: Account creation should be rejected when funding balance is below the $100 minimum expected [false] but found [true]
+	at com.parabank.tests.AccountTest.testOpenAccountBelowMinDeposit(AccountTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_16 | TC_005 | Req_003)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTotalBalanceCalculation">
+                  </a> <!-- testTotalBalanceCalculation -->
+                  <span class="method-name">testTotalBalanceCalculation</span>
+                  <div class="stack-trace">java.lang.NumberFormatException: empty String
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:1866)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:971)
+	at com.parabank.tests.BaseTest.currencyValue(BaseTest.java:114)
+	at com.parabank.tests.AccountTest.testTotalBalanceCalculation(AccountTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_18 | TC_014 | Req_006)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.AuthTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRecoverLoginValidDetails">
+                  </a> <!-- testRecoverLoginValidDetails -->
+                  <span class="method-name">testRecoverLoginValidDetails</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51271}, goog:processID: 28868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51271/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62d4f9591c56a46dcb59e7c0919b8453
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+	at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+	at com.parabank.tests.AuthTest.testRecoverLoginValidDetails(AuthTest.java:112)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_51 | TC_214 | Req_071)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.NavigationSearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFilterProductCategoryTabs">
+                  </a> <!-- testFilterProductCategoryTabs -->
+                  <span class="method-name">testFilterProductCategoryTabs</span>
+                  <div class="stack-trace">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (334, 971)
+  (Session info: chrome=158.0.8127.108)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5cfd31c67b8636b1ba75afd6c3974f21, clickElement {id=f.05FAD546287C90A4D61849409C7967AB.d.C398BC9C67B97E33B3F70FBB280461DD.e.250}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55180}, goog:processID: 8412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55180/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5cfd31c67b8636b1ba75afd6c3974f21)] -&gt; css selector: [data-tab-cards-tabs] button[data-tab]]
+Session ID: 5cfd31c67b8636b1ba75afd6c3974f21
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.parabank.pages.ParasoftProductsPage.selectCategoryTab(ParasoftProductsPage.java:37)
+	at com.parabank.tests.NavigationSearchTest.testFilterProductCategoryTabs(NavigationSearchTest.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_50 | TC_443 | Req_140)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchExistingTerm">
+                  </a> <!-- testSearchExistingTerm -->
+                  <span class="method-name">testSearchExistingTerm</span>
+                  <div class="stack-trace">java.lang.AssertionError: Search should return results related to SOAtest expected [true] but found [false]
+	at com.parabank.tests.NavigationSearchTest.testSearchExistingTerm(NavigationSearchTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_48 | TC_429 | Req_136)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.BillPayTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayAllFieldsEmpty">
+                  </a> <!-- testBillPayAllFieldsEmpty -->
+                  <span class="method-name">testBillPayAllFieldsEmpty</span>
+                  <div class="stack-trace">java.lang.AssertionError: Empty form should report missing amount expected [true] but found [false]
+	at com.parabank.tests.BillPayTest.testBillPayAllFieldsEmpty(BillPayTest.java:102)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_58 | TC_052 | Req_015)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayDebitTransactionRecorded">
+                  </a> <!-- testBillPayDebitTransactionRecorded -->
+                  <span class="method-name">testBillPayDebitTransactionRecorded</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;41649&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5f69b10cb19ef020938effcdb0a5db70, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;41649&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52814}, goog:processID: 2968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52814/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f69b10cb19ef020938effcdb0a5db70
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.BillPayTest.testBillPayDebitTransactionRecorded(BillPayTest.java:85)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_36 | TC_066 | Req_018)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayEmptyAmount">
+                  </a> <!-- testBillPayEmptyAmount -->
+                  <span class="method-name">testBillPayEmptyAmount</span>
+                  <div class="stack-trace">java.lang.AssertionError: Amount should show its field-specific error expected [true] but found [false]
+	at com.parabank.tests.BillPayTest.testBillPayEmptyAmount(BillPayTest.java:50)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_32 | TC_051 | Req_015)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.TransferTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBalancesUpdatedAfterTransfer">
+                  </a> <!-- testBalancesUpdatedAfterTransfer -->
+                  <span class="method-name">testBalancesUpdatedAfterTransfer</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;39651&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7bcf3e9cc2aa0b15e9722fbfb15d0851, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;39651&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52179}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52179/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7bcf3e9cc2aa0b15e9722fbfb15d0851
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.TransferTest.testBalancesUpdatedAfterTransfer(TransferTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_28 | TC_038 | Req_013)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferExceedingBalance">
+                  </a> <!-- testTransferExceedingBalance -->
+                  <span class="method-name">testTransferExceedingBalance</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;40095&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a9761d031fb736f65efac6adeb2ca77, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;40095&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52293}, goog:processID: 30300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52293/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a9761d031fb736f65efac6adeb2ca77
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.TransferTest.testTransferExceedingBalance(TransferTest.java:66)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_27 | TC_035 | Req_011)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferMinBoundaryAmount">
+                  </a> <!-- testTransferMinBoundaryAmount -->
+                  <span class="method-name">testTransferMinBoundaryAmount</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52349}, goog:processID: 19888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52349/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12247a96aff2c2c4116cd3384a02499d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+	at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+	at com.parabank.tests.BaseTest.ensureAccounts(BaseTest.java:82)
+	at com.parabank.tests.TransferTest.testTransferMinBoundaryAmount(TransferTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_22 | TC_025 | Req_010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferNegativeAmount">
+                  </a> <!-- testTransferNegativeAmount -->
+                  <span class="method-name">testTransferNegativeAmount</span>
+                  <div class="stack-trace">java.lang.AssertionError: Negative transfer amount should not complete expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferNegativeAmount(TransferTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_24 | TC_028 | Req_010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferSameFromAndToAccount">
+                  </a> <!-- testTransferSameFromAndToAccount -->
+                  <span class="method-name">testTransferSameFromAndToAccount</span>
+                  <div class="stack-trace">java.lang.AssertionError: Transfer to the same account should be rejected expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferSameFromAndToAccount(TransferTest.java:93)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_57 | TC_037 | Req_012)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferZeroAmount">
+                  </a> <!-- testTransferZeroAmount -->
+                  <span class="method-name">testTransferZeroAmount</span>
+                  <div class="stack-trace">java.lang.AssertionError: Zero-value transfer should be rejected expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferZeroAmount(TransferTest.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_23 | TC_024 | Req_010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.tests.LoanAndProfileTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoanDownPaymentExceedingBalance">
+                  </a> <!-- testLoanDownPaymentExceedingBalance -->
+                  <span class="method-name">testLoanDownPaymentExceedingBalance</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;45534&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0dbc655a66ed3b605bf55c648723d8bd, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;45534&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54575}, goog:processID: 35628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54575/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0dbc655a66ed3b605bf55c648723d8bd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.LoanAndProfileTest.testLoanDownPaymentExceedingBalance(LoanAndProfileTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(AUTO_43 | TC_129 | Req_029)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-failed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.TransactionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionByDateRange">
+                  </a> <!-- testFindTransactionByDateRange -->
+                  <span class="method-name">testFindTransactionByDateRange</span>
+                  <em>
+(AUTO_40 | TC_085 | Req_021)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionByExactAmount">
+                  </a> <!-- testFindTransactionByExactAmount -->
+                  <span class="method-name">testFindTransactionByExactAmount</span>
+                  <em>
+(AUTO_41 | TC_090 | Req_022)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFindTransactionNonExistentId">
+                  </a> <!-- testFindTransactionNonExistentId -->
+                  <span class="method-name">testFindTransactionNonExistentId</span>
+                  <em>
+(AUTO_59 | TC_068 | Req_019)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.AccountTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOpenAccountDetails">
+                  </a> <!-- testOpenAccountDetails -->
+                  <span class="method-name">testOpenAccountDetails</span>
+                  <em>
+(AUTO_19 | TC_016 | Req_007)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOpenCheckingAccount">
+                  </a> <!-- testOpenCheckingAccount -->
+                  <span class="method-name">testOpenCheckingAccount</span>
+                  <em>
+(AUTO_14 | TC_001 | Req_001)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOpenSavingsAccount">
+                  </a> <!-- testOpenSavingsAccount -->
+                  <span class="method-name">testOpenSavingsAccount</span>
+                  <em>
+(AUTO_15 | TC_002 | Req_001)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.NavigationSearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRedirectProductsHeaderLink">
+                  </a> <!-- testRedirectProductsHeaderLink -->
+                  <span class="method-name">testRedirectProductsHeaderLink</span>
+                  <em>
+(AUTO_47 | TC_393 | Req_123)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchNonExistentTerm">
+                  </a> <!-- testSearchNonExistentTerm -->
+                  <span class="method-name">testSearchNonExistentTerm</span>
+                  <em>
+(AUTO_49 | TC_430 | Req_136)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.AuthTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDirectUrlAfterLogout">
+                  </a> <!-- testDirectUrlAfterLogout -->
+                  <span class="method-name">testDirectUrlAfterLogout</span>
+                  <em>
+(AUTO_13 | TC_137 | Req_031)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyRegistrationForm">
+                  </a> <!-- testEmptyRegistrationForm -->
+                  <span class="method-name">testEmptyRegistrationForm</span>
+                  <em>
+(AUTO_02 | TC_146 | Req_037)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginEmptyFields">
+                  </a> <!-- testLoginEmptyFields -->
+                  <span class="method-name">testLoginEmptyFields</span>
+                  <em>
+(AUTO_10 | TC_187 | Req_053)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginNonExistentUser">
+                  </a> <!-- testLoginNonExistentUser -->
+                  <span class="method-name">testLoginNonExistentUser</span>
+                  <em>
+(AUTO_09 | TC_273 | Req_090)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginWrongPassword">
+                  </a> <!-- testLoginWrongPassword -->
+                  <span class="method-name">testLoginWrongPassword</span>
+                  <em>
+(AUTO_08 | TC_271 | Req_090)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRecoverLoginEmptyForm">
+                  </a> <!-- testRecoverLoginEmptyForm -->
+                  <span class="method-name">testRecoverLoginEmptyForm</span>
+                  <em>
+(AUTO_53 | TC_216 | Req_070)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRecoverLoginUnregisteredUser">
+                  </a> <!-- testRecoverLoginUnregisteredUser -->
+                  <span class="method-name">testRecoverLoginUnregisteredUser</span>
+                  <em>
+(AUTO_54 | TC_218 | Req_074)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRecoverLoginWrongSSN">
+                  </a> <!-- testRecoverLoginWrongSSN -->
+                  <span class="method-name">testRecoverLoginWrongSSN</span>
+                  <em>
+(AUTO_52 | TC_215 | Req_073)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterEmptySSN">
+                  </a> <!-- testRegisterEmptySSN -->
+                  <span class="method-name">testRegisterEmptySSN</span>
+                  <em>
+(AUTO_05 | TC_150 | Req_037)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterEmptyUsername">
+                  </a> <!-- testRegisterEmptyUsername -->
+                  <span class="method-name">testRegisterEmptyUsername</span>
+                  <em>
+(AUTO_03 | TC_147 | Req_037)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterMismatchedPasswords">
+                  </a> <!-- testRegisterMismatchedPasswords -->
+                  <span class="method-name">testRegisterMismatchedPasswords</span>
+                  <em>
+(AUTO_04 | TC_148 | Req_040)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSuccessfulLogout">
+                  </a> <!-- testSuccessfulLogout -->
+                  <span class="method-name">testSuccessfulLogout</span>
+                  <em>
+(AUTO_12 | TC_135 | Req_031)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidLogin">
+                  </a> <!-- testValidLogin -->
+                  <span class="method-name">testValidLogin</span>
+                  <em>
+(AUTO_07 | TC_184 | Req_050)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidRegistration">
+                  </a> <!-- testValidRegistration -->
+                  <span class="method-name">testValidRegistration</span>
+                  <em>
+(AUTO_01 | TC_145 | Req_042)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.BillPayTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayEmptyAccountNumber">
+                  </a> <!-- testBillPayEmptyAccountNumber -->
+                  <span class="method-name">testBillPayEmptyAccountNumber</span>
+                  <em>
+(AUTO_31 | TC_049 | Req_015)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayEmptyPayeeName">
+                  </a> <!-- testBillPayEmptyPayeeName -->
+                  <span class="method-name">testBillPayEmptyPayeeName</span>
+                  <em>
+(AUTO_30 | TC_043 | Req_015)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayMismatchedAccounts">
+                  </a> <!-- testBillPayMismatchedAccounts -->
+                  <span class="method-name">testBillPayMismatchedAccounts</span>
+                  <em>
+(AUTO_33 | TC_053 | Req_016)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayNonNumericAccount">
+                  </a> <!-- testBillPayNonNumericAccount -->
+                  <span class="method-name">testBillPayNonNumericAccount</span>
+                  <em>
+(AUTO_34 | TC_054 | Req_016)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBillPayNonNumericAmount">
+                  </a> <!-- testBillPayNonNumericAmount -->
+                  <span class="method-name">testBillPayNonNumericAmount</span>
+                  <em>
+(AUTO_35 | TC_063 | Req_017)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidBillPayment">
+                  </a> <!-- testValidBillPayment -->
+                  <span class="method-name">testValidBillPayment</span>
+                  <em>
+(AUTO_29 | TC_041 | Req_014)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.TransferTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferEmptyAmount">
+                  </a> <!-- testTransferEmptyAmount -->
+                  <span class="method-name">testTransferEmptyAmount</span>
+                  <em>
+(AUTO_25 | TC_027 | Req_010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferNonNumericAmount">
+                  </a> <!-- testTransferNonNumericAmount -->
+                  <span class="method-name">testTransferNonNumericAmount</span>
+                  <em>
+(AUTO_26 | TC_029 | Req_010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidFundTransfer">
+                  </a> <!-- testValidFundTransfer -->
+                  <span class="method-name">testValidFundTransfer</span>
+                  <em>
+(AUTO_21 | TC_022 | Req_009)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+          <div class="suite-ParaBank_UI_Regression-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.LoanAndProfileTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoanRequestEmptyAmount">
+                  </a> <!-- testLoanRequestEmptyAmount -->
+                  <span class="method-name">testLoanRequestEmptyAmount</span>
+                  <em>
+(AUTO_44 | TC_115 | Req_028)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testUpdateContactEmptyFirstName">
+                  </a> <!-- testUpdateContactEmptyFirstName -->
+                  <span class="method-name">testUpdateContactEmptyFirstName</span>
+                  <em>
+(AUTO_60 | TC_101 | Req_025)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testUpdatedContactPersistsAfterRelogin">
+                  </a> <!-- testUpdatedContactPersistsAfterRelogin -->
+                  <span class="method-name">testUpdatedContactPersistsAfterRelogin</span>
+                  <em>
+(AUTO_46 | TC_111 | Req_026)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidLoanRequestApproved">
+                  </a> <!-- testValidLoanRequestApproved -->
+                  <span class="method-name">testValidLoanRequestApproved</span>
+                  <em>
+(AUTO_42 | TC_113 | Req_027)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidUpdateContactInfo">
+                  </a> <!-- testValidUpdateContactInfo -->
+                  <span class="method-name">testValidUpdateContactInfo</span>
+                  <em>
+(AUTO_45 | TC_100 | Req_025)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ParaBank_UI_Regression-class-passed -->
+        </div> <!-- panel ParaBank_UI_Regression -->
+        <div panel-name="test-xml-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Mega Store\Desktop\Parabank Automation\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;ParaBank UI Regression&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;ParaBank Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.tests.AuthTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.AccountTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.TransferTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.BillPayTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.TransactionsTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.LoanAndProfileTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.NavigationSearchTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- ParaBank Tests --&gt;
+&lt;/suite&gt; &lt;!-- ParaBank UI Regression --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for ParaBank UI Regression</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">ParaBank Tests (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for ParaBank UI Regression</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for ParaBank UI Regression</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_ParaBank_UI_Regression');
+function tableData_ParaBank_UI_Regression() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(58);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testRecoverLoginValidDetails')
+data.setCell(0, 2, 'com.parabank.tests.AuthTest')
+data.setCell(0, 3, 18654);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testTransferMinBoundaryAmount')
+data.setCell(1, 2, 'com.parabank.tests.TransferTest')
+data.setCell(1, 3, 18354);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testOpenAccountBelowMinDeposit')
+data.setCell(2, 2, 'com.parabank.tests.AccountTest')
+data.setCell(2, 3, 10970);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testBillPayEmptyAccountNumber')
+data.setCell(3, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(3, 3, 10879);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testBillPayMismatchedAccounts')
+data.setCell(4, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(4, 3, 10254);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testValidFundTransfer')
+data.setCell(5, 2, 'com.parabank.tests.TransferTest')
+data.setCell(5, 3, 10189);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testFindTransactionNonExistentId')
+data.setCell(6, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(6, 3, 9026);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testUpdatedContactPersistsAfterRelogin')
+data.setCell(7, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(7, 3, 8994);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testTransferEmptyAmount')
+data.setCell(8, 2, 'com.parabank.tests.TransferTest')
+data.setCell(8, 3, 8607);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testTransferNegativeAmount')
+data.setCell(9, 2, 'com.parabank.tests.TransferTest')
+data.setCell(9, 3, 8505);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testTransferZeroAmount')
+data.setCell(10, 2, 'com.parabank.tests.TransferTest')
+data.setCell(10, 3, 8296);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testTransferNonNumericAmount')
+data.setCell(11, 2, 'com.parabank.tests.TransferTest')
+data.setCell(11, 3, 8288);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testFindTransactionByExactAmount')
+data.setCell(12, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(12, 3, 8060);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testFindTransactionByDateRange')
+data.setCell(13, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(13, 3, 7890);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testFilterActivityByDebit')
+data.setCell(14, 2, 'com.parabank.tests.AccountTest')
+data.setCell(14, 3, 7777);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testBalancesUpdatedAfterTransfer')
+data.setCell(15, 2, 'com.parabank.tests.TransferTest')
+data.setCell(15, 3, 7603);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testFilterActivityByCredit')
+data.setCell(16, 2, 'com.parabank.tests.AccountTest')
+data.setCell(16, 3, 7561);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testBillPayEmptyPayeeName')
+data.setCell(17, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(17, 3, 7426);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testFindTransactionByValidId')
+data.setCell(18, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(18, 3, 7344);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'testAllAccountsListedInOverview')
+data.setCell(19, 2, 'com.parabank.tests.AccountTest')
+data.setCell(19, 3, 6952);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'testTotalBalanceCalculation')
+data.setCell(20, 2, 'com.parabank.tests.AccountTest')
+data.setCell(20, 3, 6871);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'testFindTransactionByValidDate')
+data.setCell(21, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(21, 3, 6772);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'testTransferExceedingBalance')
+data.setCell(22, 2, 'com.parabank.tests.TransferTest')
+data.setCell(22, 3, 6750);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'testBillPayEmptyAmount')
+data.setCell(23, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(23, 3, 6502);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'testOpenAccountDetails')
+data.setCell(24, 2, 'com.parabank.tests.AccountTest')
+data.setCell(24, 3, 6436);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'testValidBillPayment')
+data.setCell(25, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(25, 3, 6416);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'testTransferSameFromAndToAccount')
+data.setCell(26, 2, 'com.parabank.tests.TransferTest')
+data.setCell(26, 3, 6347);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'testFindTransactionInvalidDateFormat')
+data.setCell(27, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(27, 3, 6301);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'testValidUpdateContactInfo')
+data.setCell(28, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(28, 3, 6229);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'testValidLoanRequestApproved')
+data.setCell(29, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(29, 3, 6210);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'testOpenSavingsAccount')
+data.setCell(30, 2, 'com.parabank.tests.AccountTest')
+data.setCell(30, 3, 5944);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'testBillPayDebitTransactionRecorded')
+data.setCell(31, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(31, 3, 5788);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'testLoanRequestEmptyAmount')
+data.setCell(32, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(32, 3, 5782);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'testOpenCheckingAccount')
+data.setCell(33, 2, 'com.parabank.tests.AccountTest')
+data.setCell(33, 3, 5651);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'testBillPayAllFieldsEmpty')
+data.setCell(34, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(34, 3, 5601);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'testBillPayNonNumericAccount')
+data.setCell(35, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(35, 3, 5354);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'testBillPayNonNumericAmount')
+data.setCell(36, 2, 'com.parabank.tests.BillPayTest')
+data.setCell(36, 3, 5292);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'testRecoverLoginWrongSSN')
+data.setCell(37, 2, 'com.parabank.tests.AuthTest')
+data.setCell(37, 3, 5041);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'testUpdateContactEmptyFirstName')
+data.setCell(38, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(38, 3, 4598);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'testNewAccountInOverview')
+data.setCell(39, 2, 'com.parabank.tests.AccountTest')
+data.setCell(39, 3, 4593);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'testLoginWrongPassword')
+data.setCell(40, 2, 'com.parabank.tests.AuthTest')
+data.setCell(40, 3, 4482);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'testValidLogin')
+data.setCell(41, 2, 'com.parabank.tests.AuthTest')
+data.setCell(41, 3, 4428);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'testLoanDownPaymentExceedingBalance')
+data.setCell(42, 2, 'com.parabank.tests.LoanAndProfileTest')
+data.setCell(42, 3, 4334);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'testDirectUrlAfterLogout')
+data.setCell(43, 2, 'com.parabank.tests.AuthTest')
+data.setCell(43, 3, 4297);
+data.setCell(44, 0, 44)
+data.setCell(44, 1, 'testSearchNonExistentTerm')
+data.setCell(44, 2, 'com.parabank.tests.NavigationSearchTest')
+data.setCell(44, 3, 4200);
+data.setCell(45, 0, 45)
+data.setCell(45, 1, 'testSuccessfulLogout')
+data.setCell(45, 2, 'com.parabank.tests.AuthTest')
+data.setCell(45, 3, 4062);
+data.setCell(46, 0, 46)
+data.setCell(46, 1, 'testRecoverLoginUnregisteredUser')
+data.setCell(46, 2, 'com.parabank.tests.AuthTest')
+data.setCell(46, 3, 3246);
+data.setCell(47, 0, 47)
+data.setCell(47, 1, 'testRedirectProductsHeaderLink')
+data.setCell(47, 2, 'com.parabank.tests.NavigationSearchTest')
+data.setCell(47, 3, 3186);
+data.setCell(48, 0, 48)
+data.setCell(48, 1, 'testRegisterEmptySSN')
+data.setCell(48, 2, 'com.parabank.tests.AuthTest')
+data.setCell(48, 3, 2918);
+data.setCell(49, 0, 49)
+data.setCell(49, 1, 'testLoginNonExistentUser')
+data.setCell(49, 2, 'com.parabank.tests.AuthTest')
+data.setCell(49, 3, 2917);
+data.setCell(50, 0, 50)
+data.setCell(50, 1, 'testRegisterMismatchedPasswords')
+data.setCell(50, 2, 'com.parabank.tests.AuthTest')
+data.setCell(50, 3, 2835);
+data.setCell(51, 0, 51)
+data.setCell(51, 1, 'testValidRegistration')
+data.setCell(51, 2, 'com.parabank.tests.AuthTest')
+data.setCell(51, 3, 2797);
+data.setCell(52, 0, 52)
+data.setCell(52, 1, 'testSearchExistingTerm')
+data.setCell(52, 2, 'com.parabank.tests.NavigationSearchTest')
+data.setCell(52, 3, 2744);
+data.setCell(53, 0, 53)
+data.setCell(53, 1, 'testFilterProductCategoryTabs')
+data.setCell(53, 2, 'com.parabank.tests.NavigationSearchTest')
+data.setCell(53, 3, 2730);
+data.setCell(54, 0, 54)
+data.setCell(54, 1, 'testRegisterEmptyUsername')
+data.setCell(54, 2, 'com.parabank.tests.AuthTest')
+data.setCell(54, 3, 2688);
+data.setCell(55, 0, 55)
+data.setCell(55, 1, 'testLoginEmptyFields')
+data.setCell(55, 2, 'com.parabank.tests.AuthTest')
+data.setCell(55, 3, 2229);
+data.setCell(56, 0, 56)
+data.setCell(56, 1, 'testEmptyRegistrationForm')
+data.setCell(56, 2, 'com.parabank.tests.AuthTest')
+data.setCell(56, 3, 2160);
+data.setCell(57, 0, 57)
+data.setCell(57, 1, 'testRecoverLoginEmptyForm')
+data.setCell(57, 2, 'com.parabank.tests.AuthTest')
+data.setCell(57, 3, 1997);
+window.suiteTableData['ParaBank_UI_Regression']= { tableData: data, tableDiv: 'times-div-ParaBank_UI_Regression'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 6 minutes</span>
+              <div id="times-div-ParaBank_UI_Regression">
+              </div> <!-- times-div-ParaBank_UI_Regression -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for ParaBank UI Regression</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-ParaBank_UI_Regression" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.AuthTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDirectUrlAfterLogout</span>
+                <span class="method-start">1242 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">5541 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">5722 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptyRegistrationForm</span>
+                <span class="method-start">6379 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">8539 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">8688 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginEmptyFields</span>
+                <span class="method-start">9361 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">11590 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">11749 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginNonExistentUser</span>
+                <span class="method-start">12431 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">15349 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">15503 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginWrongPassword</span>
+                <span class="method-start">16167 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">20650 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">20808 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRecoverLoginEmptyForm</span>
+                <span class="method-start">21481 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">23478 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">23617 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRecoverLoginUnregisteredUser</span>
+                <span class="method-start">24250 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">27496 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">27642 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testRecoverLoginValidDetails</span>
+                <span class="method-start">28291 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">46949 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">47131 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRecoverLoginWrongSSN</span>
+                <span class="method-start">47735 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">52777 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">52898 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterEmptySSN</span>
+                <span class="method-start">53504 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">56422 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">56566 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterEmptyUsername</span>
+                <span class="method-start">57149 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">59837 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">59972 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterMismatchedPasswords</span>
+                <span class="method-start">60586 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">63421 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">63560 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSuccessfulLogout</span>
+                <span class="method-start">64135 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">68197 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">68331 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidLogin</span>
+                <span class="method-start">68961 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">73389 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">73528 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidRegistration</span>
+                <span class="method-start">74174 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">76971 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.AccountTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">77111 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testAllAccountsListedInOverview</span>
+                <span class="method-start">77718 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">84671 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">84809 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFilterActivityByCredit</span>
+                <span class="method-start">85428 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">92990 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">93145 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFilterActivityByDebit</span>
+                <span class="method-start">93783 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">101560 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">101698 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testNewAccountInOverview</span>
+                <span class="method-start">102348 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">106942 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">107089 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testOpenAccountBelowMinDeposit</span>
+                <span class="method-start">107692 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">118663 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">118817 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testOpenAccountDetails</span>
+                <span class="method-start">119452 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">125889 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">126023 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testOpenCheckingAccount</span>
+                <span class="method-start">126668 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">132320 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">132465 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testOpenSavingsAccount</span>
+                <span class="method-start">133108 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">139052 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">139198 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTotalBalanceCalculation</span>
+                <span class="method-start">139835 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">146706 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.TransferTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">146847 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testBalancesUpdatedAfterTransfer</span>
+                <span class="method-start">147437 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">155041 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">155200 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testTransferEmptyAmount</span>
+                <span class="method-start">155818 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">164425 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">164582 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTransferExceedingBalance</span>
+                <span class="method-start">165230 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">171981 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">172143 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTransferMinBoundaryAmount</span>
+                <span class="method-start">172791 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">191145 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">191336 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTransferNegativeAmount</span>
+                <span class="method-start">191985 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">200490 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">202178 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testTransferNonNumericAmount</span>
+                <span class="method-start">202729 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">211017 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">211164 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTransferSameFromAndToAccount</span>
+                <span class="method-start">211773 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">218120 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">218263 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testTransferZeroAmount</span>
+                <span class="method-start">218858 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">227155 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">227320 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidFundTransfer</span>
+                <span class="method-start">227944 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">238133 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.BillPayTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">238280 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testBillPayAllFieldsEmpty</span>
+                <span class="method-start">238938 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">244540 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">244669 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testBillPayDebitTransactionRecorded</span>
+                <span class="method-start">245315 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">251104 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">251287 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBillPayEmptyAccountNumber</span>
+                <span class="method-start">252032 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">262911 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">263076 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testBillPayEmptyAmount</span>
+                <span class="method-start">263793 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">270295 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">270451 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBillPayEmptyPayeeName</span>
+                <span class="method-start">271071 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">278497 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">278620 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBillPayMismatchedAccounts</span>
+                <span class="method-start">279214 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">289469 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">289624 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBillPayNonNumericAccount</span>
+                <span class="method-start">290210 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">295564 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">295702 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBillPayNonNumericAmount</span>
+                <span class="method-start">296369 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">301661 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">301793 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidBillPayment</span>
+                <span class="method-start">302416 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">308832 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.TransactionsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">308966 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testFindTransactionByDateRange</span>
+                <span class="method-start">309631 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">317522 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">317663 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testFindTransactionByExactAmount</span>
+                <span class="method-start">318313 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">326373 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">326529 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFindTransactionByValidDate</span>
+                <span class="method-start">327210 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">333983 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">334141 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFindTransactionByValidId</span>
+                <span class="method-start">334883 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">342227 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">342391 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFindTransactionInvalidDateFormat</span>
+                <span class="method-start">343088 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">349389 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">349551 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testFindTransactionNonExistentId</span>
+                <span class="method-start">350274 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">359300 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.LoanAndProfileTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">359475 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testLoanDownPaymentExceedingBalance</span>
+                <span class="method-start">360185 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">364520 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">364665 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoanRequestEmptyAmount</span>
+                <span class="method-start">365350 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">371132 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">371275 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testUpdateContactEmptyFirstName</span>
+                <span class="method-start">371981 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">376579 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">376768 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testUpdatedContactPersistsAfterRelogin</span>
+                <span class="method-start">377475 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">386469 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">386641 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidLoanRequestApproved</span>
+                <span class="method-start">387293 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">393503 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">393663 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidUpdateContactInfo</span>
+                <span class="method-start">394317 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">400547 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.NavigationSearchTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">400715 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFilterProductCategoryTabs</span>
+                <span class="method-start">401357 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">404088 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">404262 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRedirectProductsHeaderLink</span>
+                <span class="method-start">404916 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">408102 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">408264 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testSearchExistingTerm</span>
+                <span class="method-start">408924 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">411669 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startBrowser</span>
+                <span class="method-start">411851 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSearchNonExistentTerm</span>
+                <span class="method-start">412543 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">stopBrowser</span>
+                <span class="method-start">416744 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,17 @@
+com\parabank\pages\BillPayPage.class
+com\parabank\pages\LoginPage.class
+com\parabank\pages\BasePage.class
+com\parabank\pages\RequestLoanPage.class
+com\parabank\pages\AccountsOverviewPage.class
+com\parabank\components\HeaderComponent.class
+com\parabank\pages\ForgotLoginPage.class
+com\parabank\pages\RegisterPage.class
+com\parabank\components\LeftMenuComponent.class
+com\parabank\pages\AccountDetailsPage.class
+com\parabank\pages\ParasoftSearchPage.class
+com\parabank\pages\TransferFundsPage.class
+com\parabank\pages\UpdateContactInfoPage.class
+com\parabank\pages\FindTransactionsPage.class
+com\parabank\pages\OpenNewAccountPage.class
+com\parabank\pages\RegisterPage$RegistrationResult.class
+com\parabank\pages\ParasoftProductsPage.class

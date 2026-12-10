@@ -1,0 +1,1869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="58" passed="36" failed="22" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-10T03:22:45 EET" name="ParaBank UI Regression" finished-at="2026-12-10T03:29:42 EET" duration-ms="416971">
+    <groups>
+    </groups>
+    <test started-at="2026-12-10T03:22:45 EET" name="ParaBank Tests" finished-at="2026-12-10T03:29:42 EET" duration-ms="416971">
+      <class name="com.parabank.tests.BillPayTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:43 EET" name="startBrowser" finished-at="2026-12-10T03:26:44 EET" duration-ms="658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayAllFieldsEmpty()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:44 EET" name="testBillPayAllFieldsEmpty" description="AUTO_58 | TC_052 | Req_015" finished-at="2026-12-10T03:26:49 EET" duration-ms="5601" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Empty form should report missing amount expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Empty form should report missing amount expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.BillPayTest.testBillPayAllFieldsEmpty(BillPayTest.java:102)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayAllFieldsEmpty -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:49 EET" name="stopBrowser" finished-at="2026-12-10T03:26:49 EET" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:49 EET" name="startBrowser" finished-at="2026-12-10T03:26:50 EET" duration-ms="645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayDebitTransactionRecorded()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:50 EET" name="testBillPayDebitTransactionRecorded" description="AUTO_36 | TC_066 | Req_018" finished-at="2026-12-10T03:26:56 EET" duration-ms="5788" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='41649']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5f69b10cb19ef020938effcdb0a5db70, findElement {value=//table[@id='accountTable']//a[normalize-space()='41649']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52814}, goog:processID: 2968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52814/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f69b10cb19ef020938effcdb0a5db70]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='41649']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5f69b10cb19ef020938effcdb0a5db70, findElement {value=//table[@id='accountTable']//a[normalize-space()='41649']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52814}, goog:processID: 2968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52814/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f69b10cb19ef020938effcdb0a5db70
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+at com.parabank.tests.BillPayTest.testBillPayDebitTransactionRecorded(BillPayTest.java:85)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayDebitTransactionRecorded -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:56 EET" name="stopBrowser" finished-at="2026-12-10T03:26:56 EET" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:56 EET" name="startBrowser" finished-at="2026-12-10T03:26:57 EET" duration-ms="744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayEmptyAccountNumber()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:26:57 EET" name="testBillPayEmptyAccountNumber" description="AUTO_31 | TC_049 | Req_015" finished-at="2026-12-10T03:27:08 EET" duration-ms="10879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayEmptyAccountNumber -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:08 EET" name="stopBrowser" finished-at="2026-12-10T03:27:08 EET" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:08 EET" name="startBrowser" finished-at="2026-12-10T03:27:09 EET" duration-ms="717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayEmptyAmount()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:09 EET" name="testBillPayEmptyAmount" description="AUTO_32 | TC_051 | Req_015" finished-at="2026-12-10T03:27:15 EET" duration-ms="6502" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Amount should show its field-specific error expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Amount should show its field-specific error expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.BillPayTest.testBillPayEmptyAmount(BillPayTest.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayEmptyAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:15 EET" name="stopBrowser" finished-at="2026-12-10T03:27:15 EET" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:15 EET" name="startBrowser" finished-at="2026-12-10T03:27:16 EET" duration-ms="620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayEmptyPayeeName()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:16 EET" name="testBillPayEmptyPayeeName" description="AUTO_30 | TC_043 | Req_015" finished-at="2026-12-10T03:27:23 EET" duration-ms="7426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayEmptyPayeeName -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:23 EET" name="stopBrowser" finished-at="2026-12-10T03:27:23 EET" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:23 EET" name="startBrowser" finished-at="2026-12-10T03:27:24 EET" duration-ms="594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayMismatchedAccounts()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:24 EET" name="testBillPayMismatchedAccounts" description="AUTO_33 | TC_053 | Req_016" finished-at="2026-12-10T03:27:34 EET" duration-ms="10254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayMismatchedAccounts -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:34 EET" name="stopBrowser" finished-at="2026-12-10T03:27:34 EET" duration-ms="155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:34 EET" name="startBrowser" finished-at="2026-12-10T03:27:35 EET" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayNonNumericAccount()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:35 EET" name="testBillPayNonNumericAccount" description="AUTO_34 | TC_054 | Req_016" finished-at="2026-12-10T03:27:40 EET" duration-ms="5354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayNonNumericAccount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:40 EET" name="stopBrowser" finished-at="2026-12-10T03:27:41 EET" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:41 EET" name="startBrowser" finished-at="2026-12-10T03:27:41 EET" duration-ms="667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBillPayNonNumericAmount()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:41 EET" name="testBillPayNonNumericAmount" description="AUTO_35 | TC_063 | Req_017" finished-at="2026-12-10T03:27:46 EET" duration-ms="5292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBillPayNonNumericAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:46 EET" name="stopBrowser" finished-at="2026-12-10T03:27:47 EET" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:47 EET" name="startBrowser" finished-at="2026-12-10T03:27:47 EET" duration-ms="622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidBillPayment()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:47 EET" name="testValidBillPayment" description="AUTO_29 | TC_041 | Req_014" finished-at="2026-12-10T03:27:54 EET" duration-ms="6416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBillPayment -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.BillPayTest@4690b489]" started-at="2026-12-10T03:27:54 EET" name="stopBrowser" finished-at="2026-12-10T03:27:54 EET" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.BillPayTest -->
+      <class name="com.parabank.tests.TransactionsTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:27:54 EET" name="startBrowser" finished-at="2026-12-10T03:27:54 EET" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionByDateRange()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:27:54 EET" name="testFindTransactionByDateRange" description="AUTO_40 | TC_085 | Req_021" finished-at="2026-12-10T03:28:02 EET" duration-ms="7890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionByDateRange -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:02 EET" name="stopBrowser" finished-at="2026-12-10T03:28:02 EET" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:02 EET" name="startBrowser" finished-at="2026-12-10T03:28:03 EET" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionByExactAmount()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:03 EET" name="testFindTransactionByExactAmount" description="AUTO_41 | TC_090 | Req_022" finished-at="2026-12-10T03:28:11 EET" duration-ms="8060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionByExactAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:11 EET" name="stopBrowser" finished-at="2026-12-10T03:28:11 EET" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:11 EET" name="startBrowser" finished-at="2026-12-10T03:28:12 EET" duration-ms="681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionByValidDate()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:12 EET" name="testFindTransactionByValidDate" description="AUTO_38 | TC_072 | Req_020" finished-at="2026-12-10T03:28:19 EET" duration-ms="6772" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#transactionTable tbody tr:first-child td:first-child"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [617ac9c136e05f229452e55fa6369800, findElement {value=#transactionTable tbody tr:first-child td:first-child, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53600}, goog:processID: 24888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53600/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 617ac9c136e05f229452e55fa6369800]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#transactionTable tbody tr:first-child td:first-child"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [617ac9c136e05f229452e55fa6369800, findElement {value=#transactionTable tbody tr:first-child td:first-child, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53600}, goog:processID: 24888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53600/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 617ac9c136e05f229452e55fa6369800
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountDetailsPage.firstTransactionDate(AccountDetailsPage.java:57)
+at com.parabank.tests.TransactionsTest.testFindTransactionByValidDate(TransactionsTest.java:23)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionByValidDate -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:19 EET" name="stopBrowser" finished-at="2026-12-10T03:28:19 EET" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:19 EET" name="startBrowser" finished-at="2026-12-10T03:28:20 EET" duration-ms="742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionByValidId()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:20 EET" name="testFindTransactionByValidId" description="AUTO_37 | TC_067 | Req_019" finished-at="2026-12-10T03:28:27 EET" duration-ms="7344" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[A transaction link should exist for the prepared account expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: A transaction link should exist for the prepared account expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.parabank.tests.BaseTest.firstTransactionId(BaseTest.java:121)
+at com.parabank.tests.TransactionsTest.testFindTransactionByValidId(TransactionsTest.java:13)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionByValidId -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:27 EET" name="stopBrowser" finished-at="2026-12-10T03:28:27 EET" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:27 EET" name="startBrowser" finished-at="2026-12-10T03:28:28 EET" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionInvalidDateFormat()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:28 EET" name="testFindTransactionInvalidDateFormat" description="AUTO_39 | TC_074 | Req_020" finished-at="2026-12-10T03:28:34 EET" duration-ms="6301" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Invalid transaction date format should display a validation error expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Invalid transaction date format should display a validation error expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.TransactionsTest.testFindTransactionInvalidDateFormat(TransactionsTest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionInvalidDateFormat -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:34 EET" name="stopBrowser" finished-at="2026-12-10T03:28:34 EET" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:34 EET" name="startBrowser" finished-at="2026-12-10T03:28:35 EET" duration-ms="723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFindTransactionNonExistentId()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:35 EET" name="testFindTransactionNonExistentId" description="AUTO_59 | TC_068 | Req_019" finished-at="2026-12-10T03:28:44 EET" duration-ms="9026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFindTransactionNonExistentId -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransactionsTest@79b06cab]" started-at="2026-12-10T03:28:44 EET" name="stopBrowser" finished-at="2026-12-10T03:28:44 EET" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.TransactionsTest -->
+      <class name="com.parabank.tests.AccountTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:02 EET" name="startBrowser" finished-at="2026-12-10T03:24:03 EET" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testAllAccountsListedInOverview()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:03 EET" name="testAllAccountsListedInOverview" description="AUTO_55 | TC_011 | Req_005" finished-at="2026-12-10T03:24:09 EET" duration-ms="6952" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Overview should list every customer account expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Overview should list every customer account expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.AccountTest.testAllAccountsListedInOverview(AccountTest.java:88)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllAccountsListedInOverview -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:09 EET" name="stopBrowser" finished-at="2026-12-10T03:24:10 EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:10 EET" name="startBrowser" finished-at="2026-12-10T03:24:10 EET" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFilterActivityByCredit()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:10 EET" name="testFilterActivityByCredit" description="AUTO_20 | TC_019 | Req_008" finished-at="2026-12-10T03:24:18 EET" duration-ms="7561" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Credit-filtered activity should contain only credit transactions expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Credit-filtered activity should contain only credit transactions expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.AccountTest.testFilterActivityByCredit(AccountTest.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterActivityByCredit -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:18 EET" name="stopBrowser" finished-at="2026-12-10T03:24:18 EET" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:18 EET" name="startBrowser" finished-at="2026-12-10T03:24:19 EET" duration-ms="638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFilterActivityByDebit()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:19 EET" name="testFilterActivityByDebit" description="AUTO_56 | TC_020 | Req_008" finished-at="2026-12-10T03:24:26 EET" duration-ms="7777" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Debit-filtered activity should contain only debit transactions expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Debit-filtered activity should contain only debit transactions expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.AccountTest.testFilterActivityByDebit(AccountTest.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterActivityByDebit -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:26 EET" name="stopBrowser" finished-at="2026-12-10T03:24:27 EET" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:27 EET" name="startBrowser" finished-at="2026-12-10T03:24:27 EET" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testNewAccountInOverview()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:27 EET" name="testNewAccountInOverview" description="AUTO_17 | TC_008 | Req_004" finished-at="2026-12-10T03:24:32 EET" duration-ms="4593" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='38430']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aca5aa205b852b3a3a49854de9e2023a, findElement {value=//table[@id='accountTable']//a[normalize-space()='38430']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51850}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51850/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aca5aa205b852b3a3a49854de9e2023a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='38430']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aca5aa205b852b3a3a49854de9e2023a, findElement {value=//table[@id='accountTable']//a[normalize-space()='38430']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51850}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51850/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aca5aa205b852b3a3a49854de9e2023a
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+at com.parabank.tests.AccountTest.testNewAccountInOverview(AccountTest.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewAccountInOverview -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:32 EET" name="stopBrowser" finished-at="2026-12-10T03:24:32 EET" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:32 EET" name="startBrowser" finished-at="2026-12-10T03:24:33 EET" duration-ms="603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testOpenAccountBelowMinDeposit()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:33 EET" name="testOpenAccountBelowMinDeposit" description="AUTO_16 | TC_005 | Req_003" finished-at="2026-12-10T03:24:43 EET" duration-ms="10970" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Account creation should be rejected when funding balance is below the $100 minimum expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Account creation should be rejected when funding balance is below the $100 minimum expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.parabank.tests.AccountTest.testOpenAccountBelowMinDeposit(AccountTest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenAccountBelowMinDeposit -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:43 EET" name="stopBrowser" finished-at="2026-12-10T03:24:44 EET" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:44 EET" name="startBrowser" finished-at="2026-12-10T03:24:44 EET" duration-ms="635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testOpenAccountDetails()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:44 EET" name="testOpenAccountDetails" description="AUTO_19 | TC_016 | Req_007" finished-at="2026-12-10T03:24:51 EET" duration-ms="6436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenAccountDetails -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:51 EET" name="stopBrowser" finished-at="2026-12-10T03:24:51 EET" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:51 EET" name="startBrowser" finished-at="2026-12-10T03:24:51 EET" duration-ms="645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testOpenCheckingAccount()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:51 EET" name="testOpenCheckingAccount" description="AUTO_14 | TC_001 | Req_001" finished-at="2026-12-10T03:24:57 EET" duration-ms="5651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenCheckingAccount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:57 EET" name="stopBrowser" finished-at="2026-12-10T03:24:57 EET" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:57 EET" name="startBrowser" finished-at="2026-12-10T03:24:58 EET" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testOpenSavingsAccount()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:24:58 EET" name="testOpenSavingsAccount" description="AUTO_15 | TC_002 | Req_001" finished-at="2026-12-10T03:25:04 EET" duration-ms="5944" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenSavingsAccount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:25:04 EET" name="stopBrowser" finished-at="2026-12-10T03:25:04 EET" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:25:04 EET" name="startBrowser" finished-at="2026-12-10T03:25:05 EET" duration-ms="637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTotalBalanceCalculation()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:25:05 EET" name="testTotalBalanceCalculation" description="AUTO_18 | TC_014 | Req_006" finished-at="2026-12-10T03:25:12 EET" duration-ms="6871" status="FAIL">
+          <exception class="java.lang.NumberFormatException">
+            <message>
+              <![CDATA[empty String]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NumberFormatException: empty String
+at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:1866)
+at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+at java.base/java.lang.Double.parseDouble(Double.java:971)
+at com.parabank.tests.BaseTest.currencyValue(BaseTest.java:114)
+at com.parabank.tests.AccountTest.testTotalBalanceCalculation(AccountTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NumberFormatException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTotalBalanceCalculation -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AccountTest@4386f16]" started-at="2026-12-10T03:25:12 EET" name="stopBrowser" finished-at="2026-12-10T03:25:12 EET" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.AccountTest -->
+      <class name="com.parabank.tests.AuthTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:45 EET" name="startBrowser" finished-at="2026-12-10T03:22:46 EET" duration-ms="1239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testDirectUrlAfterLogout()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:46 EET" name="testDirectUrlAfterLogout" description="AUTO_13 | TC_137 | Req_031" finished-at="2026-12-10T03:22:50 EET" duration-ms="4297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDirectUrlAfterLogout -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:50 EET" name="stopBrowser" finished-at="2026-12-10T03:22:51 EET" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:51 EET" name="startBrowser" finished-at="2026-12-10T03:22:51 EET" duration-ms="657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testEmptyRegistrationForm()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:51 EET" name="testEmptyRegistrationForm" description="AUTO_02 | TC_146 | Req_037" finished-at="2026-12-10T03:22:53 EET" duration-ms="2160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyRegistrationForm -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:53 EET" name="stopBrowser" finished-at="2026-12-10T03:22:53 EET" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:54 EET" name="startBrowser" finished-at="2026-12-10T03:22:54 EET" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginEmptyFields()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:54 EET" name="testLoginEmptyFields" description="AUTO_10 | TC_187 | Req_053" finished-at="2026-12-10T03:22:56 EET" duration-ms="2229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEmptyFields -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:56 EET" name="stopBrowser" finished-at="2026-12-10T03:22:57 EET" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:57 EET" name="startBrowser" finished-at="2026-12-10T03:22:57 EET" duration-ms="682" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginNonExistentUser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:22:57 EET" name="testLoginNonExistentUser" description="AUTO_09 | TC_273 | Req_090" finished-at="2026-12-10T03:23:00 EET" duration-ms="2917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginNonExistentUser -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:00 EET" name="stopBrowser" finished-at="2026-12-10T03:23:00 EET" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:00 EET" name="startBrowser" finished-at="2026-12-10T03:23:01 EET" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginWrongPassword()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:01 EET" name="testLoginWrongPassword" description="AUTO_08 | TC_271 | Req_090" finished-at="2026-12-10T03:23:05 EET" duration-ms="4482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWrongPassword -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:05 EET" name="stopBrowser" finished-at="2026-12-10T03:23:06 EET" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:06 EET" name="startBrowser" finished-at="2026-12-10T03:23:06 EET" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRecoverLoginEmptyForm()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:06 EET" name="testRecoverLoginEmptyForm" description="AUTO_53 | TC_216 | Req_070" finished-at="2026-12-10T03:23:08 EET" duration-ms="1997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecoverLoginEmptyForm -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:08 EET" name="stopBrowser" finished-at="2026-12-10T03:23:08 EET" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:08 EET" name="startBrowser" finished-at="2026-12-10T03:23:09 EET" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRecoverLoginUnregisteredUser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:09 EET" name="testRecoverLoginUnregisteredUser" description="AUTO_54 | TC_218 | Req_074" finished-at="2026-12-10T03:23:12 EET" duration-ms="3246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecoverLoginUnregisteredUser -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:12 EET" name="stopBrowser" finished-at="2026-12-10T03:23:12 EET" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:12 EET" name="startBrowser" finished-at="2026-12-10T03:23:13 EET" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRecoverLoginValidDetails()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:13 EET" name="testRecoverLoginValidDetails" description="AUTO_51 | TC_214 | Req_071" finished-at="2026-12-10T03:23:32 EET" duration-ms="18654" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51271}, goog:processID: 28868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51271/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62d4f9591c56a46dcb59e7c0919b8453]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51271}, goog:processID: 28868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51271/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62d4f9591c56a46dcb59e7c0919b8453
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+at com.parabank.tests.AuthTest.testRecoverLoginValidDetails(AuthTest.java:112)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecoverLoginValidDetails -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:32 EET" name="stopBrowser" finished-at="2026-12-10T03:23:32 EET" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:32 EET" name="startBrowser" finished-at="2026-12-10T03:23:33 EET" duration-ms="604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRecoverLoginWrongSSN()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:33 EET" name="testRecoverLoginWrongSSN" description="AUTO_52 | TC_215 | Req_073" finished-at="2026-12-10T03:23:38 EET" duration-ms="5041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecoverLoginWrongSSN -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:38 EET" name="stopBrowser" finished-at="2026-12-10T03:23:38 EET" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:38 EET" name="startBrowser" finished-at="2026-12-10T03:23:38 EET" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRegisterEmptySSN()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:38 EET" name="testRegisterEmptySSN" description="AUTO_05 | TC_150 | Req_037" finished-at="2026-12-10T03:23:41 EET" duration-ms="2918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterEmptySSN -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:41 EET" name="stopBrowser" finished-at="2026-12-10T03:23:41 EET" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:41 EET" name="startBrowser" finished-at="2026-12-10T03:23:42 EET" duration-ms="583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRegisterEmptyUsername()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:42 EET" name="testRegisterEmptyUsername" description="AUTO_03 | TC_147 | Req_037" finished-at="2026-12-10T03:23:45 EET" duration-ms="2688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterEmptyUsername -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:45 EET" name="stopBrowser" finished-at="2026-12-10T03:23:45 EET" duration-ms="135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:45 EET" name="startBrowser" finished-at="2026-12-10T03:23:45 EET" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRegisterMismatchedPasswords()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:45 EET" name="testRegisterMismatchedPasswords" description="AUTO_04 | TC_148 | Req_040" finished-at="2026-12-10T03:23:48 EET" duration-ms="2835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterMismatchedPasswords -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:48 EET" name="stopBrowser" finished-at="2026-12-10T03:23:48 EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:48 EET" name="startBrowser" finished-at="2026-12-10T03:23:49 EET" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testSuccessfulLogout()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:49 EET" name="testSuccessfulLogout" description="AUTO_12 | TC_135 | Req_031" finished-at="2026-12-10T03:23:53 EET" duration-ms="4062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulLogout -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:53 EET" name="stopBrowser" finished-at="2026-12-10T03:23:53 EET" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:53 EET" name="startBrowser" finished-at="2026-12-10T03:23:54 EET" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidLogin()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:54 EET" name="testValidLogin" description="AUTO_07 | TC_184 | Req_050" finished-at="2026-12-10T03:23:58 EET" duration-ms="4428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:58 EET" name="stopBrowser" finished-at="2026-12-10T03:23:58 EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:58 EET" name="startBrowser" finished-at="2026-12-10T03:23:59 EET" duration-ms="646" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidRegistration()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:23:59 EET" name="testValidRegistration" description="AUTO_01 | TC_145 | Req_042" finished-at="2026-12-10T03:24:02 EET" duration-ms="2797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidRegistration -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.AuthTest@4e91d63f]" started-at="2026-12-10T03:24:02 EET" name="stopBrowser" finished-at="2026-12-10T03:24:02 EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.AuthTest -->
+      <class name="com.parabank.tests.TransferTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:12 EET" name="startBrowser" finished-at="2026-12-10T03:25:12 EET" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testBalancesUpdatedAfterTransfer()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:12 EET" name="testBalancesUpdatedAfterTransfer" description="AUTO_28 | TC_038 | Req_013" finished-at="2026-12-10T03:25:20 EET" duration-ms="7603" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='39651']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7bcf3e9cc2aa0b15e9722fbfb15d0851, findElement {value=//table[@id='accountTable']//a[normalize-space()='39651']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52179}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52179/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7bcf3e9cc2aa0b15e9722fbfb15d0851]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='39651']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7bcf3e9cc2aa0b15e9722fbfb15d0851, findElement {value=//table[@id='accountTable']//a[normalize-space()='39651']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52179}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52179/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7bcf3e9cc2aa0b15e9722fbfb15d0851
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+at com.parabank.tests.TransferTest.testBalancesUpdatedAfterTransfer(TransferTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBalancesUpdatedAfterTransfer -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:20 EET" name="stopBrowser" finished-at="2026-12-10T03:25:20 EET" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:20 EET" name="startBrowser" finished-at="2026-12-10T03:25:21 EET" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferEmptyAmount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:21 EET" name="testTransferEmptyAmount" description="AUTO_25 | TC_027 | Req_010" finished-at="2026-12-10T03:25:29 EET" duration-ms="8607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferEmptyAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:29 EET" name="stopBrowser" finished-at="2026-12-10T03:25:29 EET" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:29 EET" name="startBrowser" finished-at="2026-12-10T03:25:30 EET" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferExceedingBalance()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:30 EET" name="testTransferExceedingBalance" description="AUTO_27 | TC_035 | Req_011" finished-at="2026-12-10T03:25:37 EET" duration-ms="6750" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='40095']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a9761d031fb736f65efac6adeb2ca77, findElement {value=//table[@id='accountTable']//a[normalize-space()='40095']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52293}, goog:processID: 30300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52293/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a9761d031fb736f65efac6adeb2ca77]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='40095']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a9761d031fb736f65efac6adeb2ca77, findElement {value=//table[@id='accountTable']//a[normalize-space()='40095']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52293}, goog:processID: 30300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52293/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a9761d031fb736f65efac6adeb2ca77
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+at com.parabank.tests.TransferTest.testTransferExceedingBalance(TransferTest.java:66)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferExceedingBalance -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:37 EET" name="stopBrowser" finished-at="2026-12-10T03:25:37 EET" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:37 EET" name="startBrowser" finished-at="2026-12-10T03:25:38 EET" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferMinBoundaryAmount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:38 EET" name="testTransferMinBoundaryAmount" description="AUTO_22 | TC_025 | Req_010" finished-at="2026-12-10T03:25:56 EET" duration-ms="18354" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52349}, goog:processID: 19888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52349/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12247a96aff2c2c4116cd3384a02499d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52349}, goog:processID: 19888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52349/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12247a96aff2c2c4116cd3384a02499d
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+at com.parabank.tests.BaseTest.ensureAccounts(BaseTest.java:82)
+at com.parabank.tests.TransferTest.testTransferMinBoundaryAmount(TransferTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferMinBoundaryAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:56 EET" name="stopBrowser" finished-at="2026-12-10T03:25:56 EET" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:56 EET" name="startBrowser" finished-at="2026-12-10T03:25:57 EET" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferNegativeAmount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:25:57 EET" name="testTransferNegativeAmount" description="AUTO_24 | TC_028 | Req_010" finished-at="2026-12-10T03:26:05 EET" duration-ms="8505" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Negative transfer amount should not complete expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Negative transfer amount should not complete expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.parabank.tests.TransferTest.testTransferNegativeAmount(TransferTest.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferNegativeAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:05 EET" name="stopBrowser" finished-at="2026-12-10T03:26:07 EET" duration-ms="1688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:07 EET" name="startBrowser" finished-at="2026-12-10T03:26:08 EET" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferNonNumericAmount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:08 EET" name="testTransferNonNumericAmount" description="AUTO_26 | TC_029 | Req_010" finished-at="2026-12-10T03:26:16 EET" duration-ms="8288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferNonNumericAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:16 EET" name="stopBrowser" finished-at="2026-12-10T03:26:16 EET" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:16 EET" name="startBrowser" finished-at="2026-12-10T03:26:17 EET" duration-ms="608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferSameFromAndToAccount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:17 EET" name="testTransferSameFromAndToAccount" description="AUTO_57 | TC_037 | Req_012" finished-at="2026-12-10T03:26:23 EET" duration-ms="6347" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Transfer to the same account should be rejected expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Transfer to the same account should be rejected expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.parabank.tests.TransferTest.testTransferSameFromAndToAccount(TransferTest.java:93)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferSameFromAndToAccount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:23 EET" name="stopBrowser" finished-at="2026-12-10T03:26:23 EET" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:23 EET" name="startBrowser" finished-at="2026-12-10T03:26:24 EET" duration-ms="595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testTransferZeroAmount()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:24 EET" name="testTransferZeroAmount" description="AUTO_23 | TC_024 | Req_010" finished-at="2026-12-10T03:26:32 EET" duration-ms="8296" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Zero-value transfer should be rejected expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Zero-value transfer should be rejected expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.parabank.tests.TransferTest.testTransferZeroAmount(TransferTest.java:35)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferZeroAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:32 EET" name="stopBrowser" finished-at="2026-12-10T03:26:32 EET" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:32 EET" name="startBrowser" finished-at="2026-12-10T03:26:33 EET" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidFundTransfer()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:33 EET" name="testValidFundTransfer" description="AUTO_21 | TC_022 | Req_009" finished-at="2026-12-10T03:26:43 EET" duration-ms="10189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidFundTransfer -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.TransferTest@363ee3a2]" started-at="2026-12-10T03:26:43 EET" name="stopBrowser" finished-at="2026-12-10T03:26:43 EET" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.TransferTest -->
+      <class name="com.parabank.tests.LoanAndProfileTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:44 EET" name="startBrowser" finished-at="2026-12-10T03:28:45 EET" duration-ms="710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoanDownPaymentExceedingBalance()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:45 EET" name="testLoanDownPaymentExceedingBalance" description="AUTO_43 | TC_129 | Req_029" finished-at="2026-12-10T03:28:49 EET" duration-ms="4334" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='45534']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0dbc655a66ed3b605bf55c648723d8bd, findElement {value=//table[@id='accountTable']//a[normalize-space()='45534']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54575}, goog:processID: 35628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54575/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0dbc655a66ed3b605bf55c648723d8bd]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//table[@id='accountTable']//a[normalize-space()='45534']/ancestor::tr/td[2]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0dbc655a66ed3b605bf55c648723d8bd, findElement {value=//table[@id='accountTable']//a[normalize-space()='45534']/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54575}, goog:processID: 35628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54575/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0dbc655a66ed3b605bf55c648723d8bd
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+at com.parabank.tests.LoanAndProfileTest.testLoanDownPaymentExceedingBalance(LoanAndProfileTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanDownPaymentExceedingBalance -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:49 EET" name="stopBrowser" finished-at="2026-12-10T03:28:49 EET" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:49 EET" name="startBrowser" finished-at="2026-12-10T03:28:50 EET" duration-ms="685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoanRequestEmptyAmount()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:50 EET" name="testLoanRequestEmptyAmount" description="AUTO_44 | TC_115 | Req_028" finished-at="2026-12-10T03:28:56 EET" duration-ms="5782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanRequestEmptyAmount -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:56 EET" name="stopBrowser" finished-at="2026-12-10T03:28:56 EET" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:56 EET" name="startBrowser" finished-at="2026-12-10T03:28:57 EET" duration-ms="706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testUpdateContactEmptyFirstName()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:28:57 EET" name="testUpdateContactEmptyFirstName" description="AUTO_60 | TC_101 | Req_025" finished-at="2026-12-10T03:29:01 EET" duration-ms="4598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateContactEmptyFirstName -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:01 EET" name="stopBrowser" finished-at="2026-12-10T03:29:02 EET" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:02 EET" name="startBrowser" finished-at="2026-12-10T03:29:02 EET" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testUpdatedContactPersistsAfterRelogin()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:02 EET" name="testUpdatedContactPersistsAfterRelogin" description="AUTO_46 | TC_111 | Req_026" finished-at="2026-12-10T03:29:11 EET" duration-ms="8994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatedContactPersistsAfterRelogin -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:11 EET" name="stopBrowser" finished-at="2026-12-10T03:29:11 EET" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:11 EET" name="startBrowser" finished-at="2026-12-10T03:29:12 EET" duration-ms="652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidLoanRequestApproved()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:12 EET" name="testValidLoanRequestApproved" description="AUTO_42 | TC_113 | Req_027" finished-at="2026-12-10T03:29:18 EET" duration-ms="6210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLoanRequestApproved -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:18 EET" name="stopBrowser" finished-at="2026-12-10T03:29:18 EET" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:18 EET" name="startBrowser" finished-at="2026-12-10T03:29:19 EET" duration-ms="654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testValidUpdateContactInfo()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:19 EET" name="testValidUpdateContactInfo" description="AUTO_45 | TC_100 | Req_025" finished-at="2026-12-10T03:29:25 EET" duration-ms="6229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidUpdateContactInfo -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.LoanAndProfileTest@3eb7fc54]" started-at="2026-12-10T03:29:25 EET" name="stopBrowser" finished-at="2026-12-10T03:29:26 EET" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.LoanAndProfileTest -->
+      <class name="com.parabank.tests.NavigationSearchTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:26 EET" name="startBrowser" finished-at="2026-12-10T03:29:26 EET" duration-ms="642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testFilterProductCategoryTabs()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:26 EET" name="testFilterProductCategoryTabs" description="AUTO_50 | TC_443 | Req_140" finished-at="2026-12-10T03:29:29 EET" duration-ms="2730" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element is not clickable at point (334, 971)
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5cfd31c67b8636b1ba75afd6c3974f21, clickElement {id=f.05FAD546287C90A4D61849409C7967AB.d.C398BC9C67B97E33B3F70FBB280461DD.e.250}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55180}, goog:processID: 8412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55180/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5cfd31c67b8636b1ba75afd6c3974f21)] -> css selector: [data-tab-cards-tabs] button[data-tab]]
+Session ID: 5cfd31c67b8636b1ba75afd6c3974f21]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (334, 971)
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5cfd31c67b8636b1ba75afd6c3974f21, clickElement {id=f.05FAD546287C90A4D61849409C7967AB.d.C398BC9C67B97E33B3F70FBB280461DD.e.250}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55180}, goog:processID: 8412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55180/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5cfd31c67b8636b1ba75afd6c3974f21)] -> css selector: [data-tab-cards-tabs] button[data-tab]]
+Session ID: 5cfd31c67b8636b1ba75afd6c3974f21
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+at com.parabank.pages.ParasoftProductsPage.selectCategoryTab(ParasoftProductsPage.java:37)
+at com.parabank.tests.NavigationSearchTest.testFilterProductCategoryTabs(NavigationSearchTest.java:46)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterProductCategoryTabs -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:29 EET" name="stopBrowser" finished-at="2026-12-10T03:29:29 EET" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:29 EET" name="startBrowser" finished-at="2026-12-10T03:29:30 EET" duration-ms="654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testRedirectProductsHeaderLink()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:30 EET" name="testRedirectProductsHeaderLink" description="AUTO_47 | TC_393 | Req_123" finished-at="2026-12-10T03:29:33 EET" duration-ms="3186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRedirectProductsHeaderLink -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:33 EET" name="stopBrowser" finished-at="2026-12-10T03:29:33 EET" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:33 EET" name="startBrowser" finished-at="2026-12-10T03:29:34 EET" duration-ms="660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testSearchExistingTerm()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:34 EET" name="testSearchExistingTerm" description="AUTO_48 | TC_429 | Req_136" finished-at="2026-12-10T03:29:36 EET" duration-ms="2744" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Search should return results related to SOAtest expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Search should return results related to SOAtest expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.parabank.tests.NavigationSearchTest.testSearchExistingTerm(NavigationSearchTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchExistingTerm -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:36 EET" name="stopBrowser" finished-at="2026-12-10T03:29:37 EET" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:37 EET" name="startBrowser" finished-at="2026-12-10T03:29:37 EET" duration-ms="692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testSearchNonExistentTerm()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:37 EET" name="testSearchNonExistentTerm" description="AUTO_49 | TC_430 | Req_136" finished-at="2026-12-10T03:29:42 EET" duration-ms="4200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchNonExistentTerm -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.parabank.tests.NavigationSearchTest@7f552bd3]" started-at="2026-12-10T03:29:42 EET" name="stopBrowser" finished-at="2026-12-10T03:29:42 EET" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.parabank.tests.NavigationSearchTest -->
+    </test> <!-- ParaBank Tests -->
+  </suite> <!-- ParaBank UI Regression -->
+</testng-results>

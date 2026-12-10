@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParaBank UI Regression]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="ParaBank Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.parabank.tests.TransactionsTest">
+        <methods>
+          <include name="testFindTransactionInvalidDateFormat"/>
+          <include name="testFindTransactionByValidDate"/>
+          <include name="testFindTransactionByValidId"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- com.parabank.tests.TransactionsTest -->
+      <class name="com.parabank.tests.AccountTest">
+        <methods>
+          <include name="testAllAccountsListedInOverview"/>
+          <include name="testFilterActivityByDebit"/>
+          <include name="testTotalBalanceCalculation"/>
+          <include name="testNewAccountInOverview"/>
+          <include name="testFilterActivityByCredit"/>
+          <include name="startBrowser"/>
+          <include name="stopBrowser"/>
+          <include name="testOpenAccountBelowMinDeposit"/>
+        </methods>
+      </class> <!-- com.parabank.tests.AccountTest -->
+      <class name="com.parabank.tests.NavigationSearchTest">
+        <methods>
+          <include name="testFilterProductCategoryTabs"/>
+          <include name="startBrowser"/>
+          <include name="testSearchExistingTerm"/>
+          <include name="stopBrowser"/>
+        </methods>
+      </class> <!-- com.parabank.tests.NavigationSearchTest -->
+      <class name="com.parabank.tests.AuthTest">
+        <methods>
+          <include name="testRecoverLoginValidDetails"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- com.parabank.tests.AuthTest -->
+      <class name="com.parabank.tests.BillPayTest">
+        <methods>
+          <include name="testBillPayAllFieldsEmpty"/>
+          <include name="startBrowser"/>
+          <include name="stopBrowser"/>
+          <include name="testBillPayEmptyAmount"/>
+          <include name="testBillPayDebitTransactionRecorded"/>
+        </methods>
+      </class> <!-- com.parabank.tests.BillPayTest -->
+      <class name="com.parabank.tests.TransferTest">
+        <methods>
+          <include name="testBalancesUpdatedAfterTransfer"/>
+          <include name="testTransferMinBoundaryAmount"/>
+          <include name="testTransferExceedingBalance"/>
+          <include name="stopBrowser"/>
+          <include name="testTransferNegativeAmount"/>
+          <include name="startBrowser"/>
+          <include name="testTransferSameFromAndToAccount"/>
+          <include name="testTransferZeroAmount"/>
+        </methods>
+      </class> <!-- com.parabank.tests.TransferTest -->
+      <class name="com.parabank.tests.LoanAndProfileTest">
+        <methods>
+          <include name="testLoanDownPaymentExceedingBalance"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- com.parabank.tests.LoanAndProfileTest -->
+    </classes>
+  </test> <!-- ParaBank Tests(failed) -->
+</suite> <!-- Failed suite [ParaBank UI Regression] -->

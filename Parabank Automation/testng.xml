@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank UI Regression">
+    <test name="ParaBank Tests">
+        <classes>
+            <class name="com.parabank.tests.AuthTest"/>
+            <class name="com.parabank.tests.AccountTest"/>
+            <class name="com.parabank.tests.TransferTest"/>
+            <class name="com.parabank.tests.BillPayTest"/>
+            <class name="com.parabank.tests.TransactionsTest"/>
+            <class name="com.parabank.tests.LoanAndProfileTest"/>
+            <class name="com.parabank.tests.NavigationSearchTest"/>
+        </classes>
+    </test>
+</suite>

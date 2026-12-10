@@ -1,0 +1,8 @@
+com\parabank\tests\TransferTest.class
+com\parabank\tests\AuthTest.class
+com\parabank\tests\LoanAndProfileTest.class
+com\parabank\tests\TransactionsTest.class
+com\parabank\tests\AccountTest.class
+com\parabank\tests\BillPayTest.class
+com\parabank\tests\NavigationSearchTest.class
+com\parabank\tests\BaseTest.class

@@ -1,0 +1,305 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">ParaBank UI Regression</th></tr>
+<tr><td><a href="#t0">ParaBank Tests</a></td><td class="num">36</td><td class="num">0</td><td class="num">0</td><td class="num attn">22</td><td class="num">416,971</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">ParaBank UI Regression</th></tr></tbody><tbody id="t0"><tr><th colspan="4">ParaBank Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="6">com.parabank.tests.AccountTest</td><td><a href="#m0">testAllAccountsListedInOverview</a></td><td rowspan="1">1796865843030</td><td rowspan="1">6952</td></tr><tr class="failedeven"><td><a href="#m1">testFilterActivityByCredit</a></td><td rowspan="1">1796865850740</td><td rowspan="1">7561</td></tr><tr class="failedeven"><td><a href="#m2">testFilterActivityByDebit</a></td><td rowspan="1">1796865859095</td><td rowspan="1">7777</td></tr><tr class="failedeven"><td><a href="#m3">testNewAccountInOverview</a></td><td rowspan="1">1796865867660</td><td rowspan="1">4593</td></tr><tr class="failedeven"><td><a href="#m4">testOpenAccountBelowMinDeposit</a></td><td rowspan="1">1796865873004</td><td rowspan="1">10970</td></tr><tr class="failedeven"><td><a href="#m5">testTotalBalanceCalculation</a></td><td rowspan="1">1796865905147</td><td rowspan="1">6871</td></tr><tr class="failedodd"><td rowspan="1">com.parabank.tests.AuthTest</td><td><a href="#m6">testRecoverLoginValidDetails</a></td><td rowspan="1">1796865793603</td><td rowspan="1">18654</td></tr><tr class="failedeven"><td rowspan="3">com.parabank.tests.BillPayTest</td><td><a href="#m7">testBillPayAllFieldsEmpty</a></td><td rowspan="1">1796866004250</td><td rowspan="1">5601</td></tr><tr class="failedeven"><td><a href="#m8">testBillPayDebitTransactionRecorded</a></td><td rowspan="1">1796866010627</td><td rowspan="1">5788</td></tr><tr class="failedeven"><td><a href="#m9">testBillPayEmptyAmount</a></td><td rowspan="1">1796866029105</td><td rowspan="1">6502</td></tr><tr class="failedodd"><td rowspan="1">com.parabank.tests.LoanAndProfileTest</td><td><a href="#m10">testLoanDownPaymentExceedingBalance</a></td><td rowspan="1">1796866125497</td><td rowspan="1">4334</td></tr><tr class="failedeven"><td rowspan="2">com.parabank.tests.NavigationSearchTest</td><td><a href="#m11">testFilterProductCategoryTabs</a></td><td rowspan="1">1796866166669</td><td rowspan="1">2730</td></tr><tr class="failedeven"><td><a href="#m12">testSearchExistingTerm</a></td><td rowspan="1">1796866174236</td><td rowspan="1">2744</td></tr><tr class="failedodd"><td rowspan="3">com.parabank.tests.TransactionsTest</td><td><a href="#m13">testFindTransactionByValidDate</a></td><td rowspan="1">1796866092522</td><td rowspan="1">6772</td></tr><tr class="failedodd"><td><a href="#m14">testFindTransactionByValidId</a></td><td rowspan="1">1796866100195</td><td rowspan="1">7344</td></tr><tr class="failedodd"><td><a href="#m15">testFindTransactionInvalidDateFormat</a></td><td rowspan="1">1796866108400</td><td rowspan="1">6301</td></tr><tr class="failedeven"><td rowspan="6">com.parabank.tests.TransferTest</td><td><a href="#m16">testBalancesUpdatedAfterTransfer</a></td><td rowspan="1">1796865912749</td><td rowspan="1">7603</td></tr><tr class="failedeven"><td><a href="#m17">testTransferExceedingBalance</a></td><td rowspan="1">1796865930542</td><td rowspan="1">6750</td></tr><tr class="failedeven"><td><a href="#m18">testTransferMinBoundaryAmount</a></td><td rowspan="1">1796865938103</td><td rowspan="1">18354</td></tr><tr class="failedeven"><td><a href="#m19">testTransferNegativeAmount</a></td><td rowspan="1">1796865957297</td><td rowspan="1">8505</td></tr><tr class="failedeven"><td><a href="#m20">testTransferSameFromAndToAccount</a></td><td rowspan="1">1796865977085</td><td rowspan="1">6347</td></tr><tr class="failedeven"><td><a href="#m21">testTransferZeroAmount</a></td><td rowspan="1">1796865984170</td><td rowspan="1">8296</td></tr><tr><th colspan="4">ParaBank Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.parabank.tests.AccountTest</td><td><a href="#m22">testOpenAccountDetails</a></td><td rowspan="1">1796865884764</td><td rowspan="1">6436</td></tr><tr class="passedeven"><td><a href="#m23">testOpenCheckingAccount</a></td><td rowspan="1">1796865891980</td><td rowspan="1">5651</td></tr><tr class="passedeven"><td><a href="#m24">testOpenSavingsAccount</a></td><td rowspan="1">1796865898420</td><td rowspan="1">5944</td></tr><tr class="passedodd"><td rowspan="14">com.parabank.tests.AuthTest</td><td><a href="#m25">testDirectUrlAfterLogout</a></td><td rowspan="1">1796865766554</td><td rowspan="1">4297</td></tr><tr class="passedodd"><td><a href="#m26">testEmptyRegistrationForm</a></td><td rowspan="1">1796865771691</td><td rowspan="1">2160</td></tr><tr class="passedodd"><td><a href="#m27">testLoginEmptyFields</a></td><td rowspan="1">1796865774673</td><td rowspan="1">2229</td></tr><tr class="passedodd"><td><a href="#m28">testLoginNonExistentUser</a></td><td rowspan="1">1796865777743</td><td rowspan="1">2917</td></tr><tr class="passedodd"><td><a href="#m29">testLoginWrongPassword</a></td><td rowspan="1">1796865781479</td><td rowspan="1">4482</td></tr><tr class="passedodd"><td><a href="#m30">testRecoverLoginEmptyForm</a></td><td rowspan="1">1796865786793</td><td rowspan="1">1997</td></tr><tr class="passedodd"><td><a href="#m31">testRecoverLoginUnregisteredUser</a></td><td rowspan="1">1796865789562</td><td rowspan="1">3246</td></tr><tr class="passedodd"><td><a href="#m32">testRecoverLoginWrongSSN</a></td><td rowspan="1">1796865813047</td><td rowspan="1">5041</td></tr><tr class="passedodd"><td><a href="#m33">testRegisterEmptySSN</a></td><td rowspan="1">1796865818816</td><td rowspan="1">2918</td></tr><tr class="passedodd"><td><a href="#m34">testRegisterEmptyUsername</a></td><td rowspan="1">1796865822461</td><td rowspan="1">2688</td></tr><tr class="passedodd"><td><a href="#m35">testRegisterMismatchedPasswords</a></td><td rowspan="1">1796865825898</td><td rowspan="1">2835</td></tr><tr class="passedodd"><td><a href="#m36">testSuccessfulLogout</a></td><td rowspan="1">1796865829447</td><td rowspan="1">4062</td></tr><tr class="passedodd"><td><a href="#m37">testValidLogin</a></td><td rowspan="1">1796865834273</td><td rowspan="1">4428</td></tr><tr class="passedodd"><td><a href="#m38">testValidRegistration</a></td><td rowspan="1">1796865839486</td><td rowspan="1">2797</td></tr><tr class="passedeven"><td rowspan="6">com.parabank.tests.BillPayTest</td><td><a href="#m39">testBillPayEmptyAccountNumber</a></td><td rowspan="1">1796866017344</td><td rowspan="1">10879</td></tr><tr class="passedeven"><td><a href="#m40">testBillPayEmptyPayeeName</a></td><td rowspan="1">1796866036383</td><td rowspan="1">7426</td></tr><tr class="passedeven"><td><a href="#m41">testBillPayMismatchedAccounts</a></td><td rowspan="1">1796866044526</td><td rowspan="1">10254</td></tr><tr class="passedeven"><td><a href="#m42">testBillPayNonNumericAccount</a></td><td rowspan="1">1796866055522</td><td rowspan="1">5354</td></tr><tr class="passedeven"><td><a href="#m43">testBillPayNonNumericAmount</a></td><td rowspan="1">1796866061681</td><td rowspan="1">5292</td></tr><tr class="passedeven"><td><a href="#m44">testValidBillPayment</a></td><td rowspan="1">1796866067728</td><td rowspan="1">6416</td></tr><tr class="passedodd"><td rowspan="5">com.parabank.tests.LoanAndProfileTest</td><td><a href="#m45">testLoanRequestEmptyAmount</a></td><td rowspan="1">1796866130662</td><td rowspan="1">5782</td></tr><tr class="passedodd"><td><a href="#m46">testUpdateContactEmptyFirstName</a></td><td rowspan="1">1796866137293</td><td rowspan="1">4598</td></tr><tr class="passedodd"><td><a href="#m47">testUpdatedContactPersistsAfterRelogin</a></td><td rowspan="1">1796866142787</td><td rowspan="1">8994</td></tr><tr class="passedodd"><td><a href="#m48">testValidLoanRequestApproved</a></td><td rowspan="1">1796866152605</td><td rowspan="1">6210</td></tr><tr class="passedodd"><td><a href="#m49">testValidUpdateContactInfo</a></td><td rowspan="1">1796866159629</td><td rowspan="1">6229</td></tr><tr class="passedeven"><td rowspan="2">com.parabank.tests.NavigationSearchTest</td><td><a href="#m50">testRedirectProductsHeaderLink</a></td><td rowspan="1">1796866170228</td><td rowspan="1">3186</td></tr><tr class="passedeven"><td><a href="#m51">testSearchNonExistentTerm</a></td><td rowspan="1">1796866177855</td><td rowspan="1">4200</td></tr><tr class="passedodd"><td rowspan="3">com.parabank.tests.TransactionsTest</td><td><a href="#m52">testFindTransactionByDateRange</a></td><td rowspan="1">1796866074943</td><td rowspan="1">7890</td></tr><tr class="passedodd"><td><a href="#m53">testFindTransactionByExactAmount</a></td><td rowspan="1">1796866083625</td><td rowspan="1">8060</td></tr><tr class="passedodd"><td><a href="#m54">testFindTransactionNonExistentId</a></td><td rowspan="1">1796866115586</td><td rowspan="1">9026</td></tr><tr class="passedeven"><td rowspan="3">com.parabank.tests.TransferTest</td><td><a href="#m55">testTransferEmptyAmount</a></td><td rowspan="1">1796865921130</td><td rowspan="1">8607</td></tr><tr class="passedeven"><td><a href="#m56">testTransferNonNumericAmount</a></td><td rowspan="1">1796865968041</td><td rowspan="1">8288</td></tr><tr class="passedeven"><td><a href="#m57">testValidFundTransfer</a></td><td rowspan="1">1796865993256</td><td rowspan="1">10189</td></tr></tbody>
+</table>
+<h2>ParaBank Tests</h2><h3 id="m0">com.parabank.tests.AccountTest#testAllAccountsListedInOverview</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Overview should list every customer account expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testAllAccountsListedInOverview(AccountTest.java:88)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.parabank.tests.AccountTest#testFilterActivityByCredit</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Credit-filtered activity should contain only credit transactions expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testFilterActivityByCredit(AccountTest.java:77)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.parabank.tests.AccountTest#testFilterActivityByDebit</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Debit-filtered activity should contain only debit transactions expected [true] but found [false]
+	at com.parabank.tests.AccountTest.testFilterActivityByDebit(AccountTest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.parabank.tests.AccountTest#testNewAccountInOverview</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;38430&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aca5aa205b852b3a3a49854de9e2023a, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;38430&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51850}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51850/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aca5aa205b852b3a3a49854de9e2023a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.AccountTest.testNewAccountInOverview(AccountTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.parabank.tests.AccountTest#testOpenAccountBelowMinDeposit</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Account creation should be rejected when funding balance is below the $100 minimum expected [false] but found [true]
+	at com.parabank.tests.AccountTest.testOpenAccountBelowMinDeposit(AccountTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.parabank.tests.AccountTest#testTotalBalanceCalculation</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NumberFormatException: empty String
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:1866)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:971)
+	at com.parabank.tests.BaseTest.currencyValue(BaseTest.java:114)
+	at com.parabank.tests.AccountTest.testTotalBalanceCalculation(AccountTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.parabank.tests.AuthTest#testRecoverLoginValidDetails</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51271}, goog:processID: 28868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51271/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62d4f9591c56a46dcb59e7c0919b8453
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+	at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+	at com.parabank.tests.AuthTest.testRecoverLoginValidDetails(AuthTest.java:112)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.parabank.tests.BillPayTest#testBillPayAllFieldsEmpty</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Empty form should report missing amount expected [true] but found [false]
+	at com.parabank.tests.BillPayTest.testBillPayAllFieldsEmpty(BillPayTest.java:102)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.parabank.tests.BillPayTest#testBillPayDebitTransactionRecorded</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;41649&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5f69b10cb19ef020938effcdb0a5db70, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;41649&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52814}, goog:processID: 2968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52814/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f69b10cb19ef020938effcdb0a5db70
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.BillPayTest.testBillPayDebitTransactionRecorded(BillPayTest.java:85)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.parabank.tests.BillPayTest#testBillPayEmptyAmount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Amount should show its field-specific error expected [true] but found [false]
+	at com.parabank.tests.BillPayTest.testBillPayEmptyAmount(BillPayTest.java:50)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.parabank.tests.LoanAndProfileTest#testLoanDownPaymentExceedingBalance</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;45534&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0dbc655a66ed3b605bf55c648723d8bd, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;45534&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54575}, goog:processID: 35628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54575/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0dbc655a66ed3b605bf55c648723d8bd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.LoanAndProfileTest.testLoanDownPaymentExceedingBalance(LoanAndProfileTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.parabank.tests.NavigationSearchTest#testFilterProductCategoryTabs</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (334, 971)
+  (Session info: chrome=158.0.8127.108)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5cfd31c67b8636b1ba75afd6c3974f21, clickElement {id=f.05FAD546287C90A4D61849409C7967AB.d.C398BC9C67B97E33B3F70FBB280461DD.e.250}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55180}, goog:processID: 8412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55180/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5cfd31c67b8636b1ba75afd6c3974f21)] -&gt; css selector: [data-tab-cards-tabs] button[data-tab]]
+Session ID: 5cfd31c67b8636b1ba75afd6c3974f21
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.parabank.pages.ParasoftProductsPage.selectCategoryTab(ParasoftProductsPage.java:37)
+	at com.parabank.tests.NavigationSearchTest.testFilterProductCategoryTabs(NavigationSearchTest.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.parabank.tests.NavigationSearchTest#testSearchExistingTerm</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Search should return results related to SOAtest expected [true] but found [false]
+	at com.parabank.tests.NavigationSearchTest.testSearchExistingTerm(NavigationSearchTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.parabank.tests.TransactionsTest#testFindTransactionByValidDate</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#transactionTable tbody tr:first-child td:first-child&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [617ac9c136e05f229452e55fa6369800, findElement {value=#transactionTable tbody tr:first-child td:first-child, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53600}, goog:processID: 24888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53600/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 617ac9c136e05f229452e55fa6369800
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountDetailsPage.firstTransactionDate(AccountDetailsPage.java:57)
+	at com.parabank.tests.TransactionsTest.testFindTransactionByValidDate(TransactionsTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.parabank.tests.TransactionsTest#testFindTransactionByValidId</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: A transaction link should exist for the prepared account expected [false] but found [true]
+	at com.parabank.tests.BaseTest.firstTransactionId(BaseTest.java:121)
+	at com.parabank.tests.TransactionsTest.testFindTransactionByValidId(TransactionsTest.java:13)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.parabank.tests.TransactionsTest#testFindTransactionInvalidDateFormat</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Invalid transaction date format should display a validation error expected [true] but found [false]
+	at com.parabank.tests.TransactionsTest.testFindTransactionInvalidDateFormat(TransactionsTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.parabank.tests.TransferTest#testBalancesUpdatedAfterTransfer</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;39651&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7bcf3e9cc2aa0b15e9722fbfb15d0851, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;39651&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52179}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52179/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7bcf3e9cc2aa0b15e9722fbfb15d0851
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.TransferTest.testBalancesUpdatedAfterTransfer(TransferTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.parabank.tests.TransferTest#testTransferExceedingBalance</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;40095&apos;]/ancestor::tr/td[2]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a9761d031fb736f65efac6adeb2ca77, findElement {value=//table[@id=&apos;accountTable&apos;]//a[normalize-space()=&apos;40095&apos;]/ancestor::tr/td[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52293}, goog:processID: 30300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52293/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a9761d031fb736f65efac6adeb2ca77
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at com.parabank.pages.AccountsOverviewPage.balanceFor(AccountsOverviewPage.java:43)
+	at com.parabank.tests.TransferTest.testTransferExceedingBalance(TransferTest.java:66)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">com.parabank.tests.TransferTest#testTransferMinBoundaryAmount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.parabank.pages.RegisterPage$$Lambda/0x000000001b23ca50@522a32b1
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\MEGAST~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52349}, goog:processID: 19888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52349/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12247a96aff2c2c4116cd3384a02499d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.parabank.pages.RegisterPage.submitAndWaitForResult(RegisterPage.java:68)
+	at com.parabank.tests.BaseTest.registerFreshCustomer(BaseTest.java:56)
+	at com.parabank.tests.BaseTest.ensureAccounts(BaseTest.java:82)
+	at com.parabank.tests.TransferTest.testTransferMinBoundaryAmount(TransferTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">com.parabank.tests.TransferTest#testTransferNegativeAmount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Negative transfer amount should not complete expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferNegativeAmount(TransferTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m20">com.parabank.tests.TransferTest#testTransferSameFromAndToAccount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Transfer to the same account should be rejected expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferSameFromAndToAccount(TransferTest.java:93)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m21">com.parabank.tests.TransferTest#testTransferZeroAmount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Zero-value transfer should be rejected expected [false] but found [true]
+	at com.parabank.tests.TransferTest.testTransferZeroAmount(TransferTest.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m22">com.parabank.tests.AccountTest#testOpenAccountDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m23">com.parabank.tests.AccountTest#testOpenCheckingAccount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m24">com.parabank.tests.AccountTest#testOpenSavingsAccount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m25">com.parabank.tests.AuthTest#testDirectUrlAfterLogout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m26">com.parabank.tests.AuthTest#testEmptyRegistrationForm</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m27">com.parabank.tests.AuthTest#testLoginEmptyFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m28">com.parabank.tests.AuthTest#testLoginNonExistentUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m29">com.parabank.tests.AuthTest#testLoginWrongPassword</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m30">com.parabank.tests.AuthTest#testRecoverLoginEmptyForm</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m31">com.parabank.tests.AuthTest#testRecoverLoginUnregisteredUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m32">com.parabank.tests.AuthTest#testRecoverLoginWrongSSN</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m33">com.parabank.tests.AuthTest#testRegisterEmptySSN</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m34">com.parabank.tests.AuthTest#testRegisterEmptyUsername</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m35">com.parabank.tests.AuthTest#testRegisterMismatchedPasswords</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m36">com.parabank.tests.AuthTest#testSuccessfulLogout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m37">com.parabank.tests.AuthTest#testValidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m38">com.parabank.tests.AuthTest#testValidRegistration</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m39">com.parabank.tests.BillPayTest#testBillPayEmptyAccountNumber</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m40">com.parabank.tests.BillPayTest#testBillPayEmptyPayeeName</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m41">com.parabank.tests.BillPayTest#testBillPayMismatchedAccounts</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m42">com.parabank.tests.BillPayTest#testBillPayNonNumericAccount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m43">com.parabank.tests.BillPayTest#testBillPayNonNumericAmount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m44">com.parabank.tests.BillPayTest#testValidBillPayment</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m45">com.parabank.tests.LoanAndProfileTest#testLoanRequestEmptyAmount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m46">com.parabank.tests.LoanAndProfileTest#testUpdateContactEmptyFirstName</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m47">com.parabank.tests.LoanAndProfileTest#testUpdatedContactPersistsAfterRelogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m48">com.parabank.tests.LoanAndProfileTest#testValidLoanRequestApproved</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m49">com.parabank.tests.LoanAndProfileTest#testValidUpdateContactInfo</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m50">com.parabank.tests.NavigationSearchTest#testRedirectProductsHeaderLink</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m51">com.parabank.tests.NavigationSearchTest#testSearchNonExistentTerm</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m52">com.parabank.tests.TransactionsTest#testFindTransactionByDateRange</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m53">com.parabank.tests.TransactionsTest#testFindTransactionByExactAmount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m54">com.parabank.tests.TransactionsTest#testFindTransactionNonExistentId</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m55">com.parabank.tests.TransferTest#testTransferEmptyAmount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m56">com.parabank.tests.TransferTest#testTransferNonNumericAmount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m57">com.parabank.tests.TransferTest#testValidFundTransfer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
