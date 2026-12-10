@@ -1,0 +1,1884 @@
+{
+  "info": {
+    "_postman_id": "dc310e1d-dd68-4d18-9b2a-a78418ef7c82",
+    "name": "ParaBank - Team APIs",
+    "description": "All API tests of the team in one collection, one folder per member. Run the folders in order.\nShared collection variables: baseUrl, username, password, customerId, accountId, fromAccountId, toAccountId, fromBalance, balance, overAmount, newAccountId. The loan folder uses its own loanCustomerId and loanFromAccountId. No environment is needed.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60194696",
+    "_collection_link": "https://go.postman.co/collection/60194696-dc310e1d-dd68-4d18-9b2a-a78418ef7c82?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "1 - Abdelrahman: Customer and Login",
+      "item": [
+        {
+          "name": "Valid login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://parabank.parasoft.com/parabank/services/bank/login/john/demo",
+              "protocol": "https",
+              "host": [
+                "parabank",
+                "parasoft",
+                "com"
+              ],
+              "path": [
+                "parabank",
+                "services",
+                "bank",
+                "login",
+                "john",
+                "demo"
+              ]
+            },
+            "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+          },
+          "response": []
+        },
+        {
+          "name": "Update customer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://parabank.parasoft.com/parabank/services/bank/customers/update/12212?firstName=Abdelrahman&lastName=Tarek&street=Smouha&city=Alexandria&state=ALX&zipCode=21561&phoneNumber=01012345678&ssn=30706290200096&username=john&password=demo",
+              "protocol": "https",
+              "host": [
+                "parabank",
+                "parasoft",
+                "com"
+              ],
+              "path": [
+                "parabank",
+                "services",
+                "bank",
+                "customers",
+                "update",
+                "12212"
+              ],
+              "query": [
+                {
+                  "key": "firstName",
+                  "value": "Abdelrahman"
+                },
+                {
+                  "key": "lastName",
+                  "value": "Tarek"
+                },
+                {
+                  "key": "street",
+                  "value": "Smouha"
+                },
+                {
+                  "key": "city",
+                  "value": "Alexandria"
+                },
+                {
+                  "key": "state",
+                  "value": "ALX"
+                },
+                {
+                  "key": "zipCode",
+                  "value": "21561"
+                },
+                {
+                  "key": "phoneNumber",
+                  "value": "01012345678"
+                },
+                {
+                  "key": "ssn",
+                  "value": "30706290200096"
+                },
+                {
+                  "key": "username",
+                  "value": "john"
+                },
+                {
+                  "key": "password",
+                  "value": "demo"
+                }
+              ]
+            },
+            "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+          },
+          "response": []
+        },
+        {
+          "name": "Get customer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://parabank.parasoft.com/parabank/services/bank/customers/12212",
+              "protocol": "https",
+              "host": [
+                "parabank",
+                "parasoft",
+                "com"
+              ],
+              "path": [
+                "parabank",
+                "services",
+                "bank",
+                "customers",
+                "12212"
+              ]
+            },
+            "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://parabank.parasoft.com/parabank/services/bank/login/abdo2026/987654321",
+              "protocol": "https",
+              "host": [
+                "parabank",
+                "parasoft",
+                "com"
+              ],
+              "path": [
+                "parabank",
+                "services",
+                "bank",
+                "login",
+                "abdo2026",
+                "987654321"
+              ],
+              "query": [
+                {
+                  "key": "Accept",
+                  "value": "application/json",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "2 - Noor: Transfer Funds",
+      "item": [
+        {
+          "name": "Open Transfer Funds",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Transfer Funds page opens\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "    pm.expect(pm.response.text()).to.include(\"Transfer Funds\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/transfer.htm",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "transfer.htm"
+              ]
+            },
+            "description": "Opens the Transfer Funds page after login (uses the session cookie set by Login)."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Accounts",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Accounts returned\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "    const accounts = pm.response.json();",
+                  "    pm.expect(accounts).to.be.an(\"array\").that.is.not.empty;",
+                  "",
+                  "    const sorted = accounts.slice().sort((a, b) => b.balance - a.balance);",
+                  "    const from = sorted[0];",
+                  "    const to = sorted.find(a => a.id !== from.id);",
+                  "",
+                  "    pm.collectionVariables.set(\"fromAccountId\", String(from.id));",
+                  "    pm.collectionVariables.set(\"toAccountId\", String(to.id));",
+                  "    pm.collectionVariables.set(\"fromBalance\", String(from.balance));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services_proxy/bank/customers/12212/accounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services_proxy",
+                "bank",
+                "customers",
+                "12212",
+                "accounts"
+              ]
+            },
+            "description": "Lists the logged-in customer's accounts and stores a source account (highest balance), a destination account, and the source balance for the transfer tests."
+          },
+          "response": []
+        },
+        {
+          "name": "Transfer - Successful",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test(\"Body confirms the transfer\", function () {",
+                  "    pm.expect(pm.response.text()).to.include(\"Successfully transferred\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services_proxy/bank/transfer?fromAccountId={{fromAccountId}}&toAccountId={{toAccountId}}&amount=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services_proxy",
+                "bank",
+                "transfer"
+              ],
+              "query": [
+                {
+                  "key": "fromAccountId",
+                  "value": "{{fromAccountId}}"
+                },
+                {
+                  "key": "toAccountId",
+                  "value": "{{toAccountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Transfers a valid amount (1.00) between two accounts. Expected to succeed."
+          },
+          "response": []
+        },
+        {
+          "name": "Transfer - Negative Amount",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Negative transfer is rejected (4xx)\", function () {",
+                  "    pm.expect(pm.response.code).to.be.within(400, 499);",
+                  "});",
+                  "pm.test(\"Body does not report success\", function () {",
+                  "    pm.expect(pm.response.text()).to.not.include(\"Successfully transferred\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/services_proxy/bank/transfer?fromAccountId={{fromAccountId}}&toAccountId={{toAccountId}}&amount=-50",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services_proxy",
+                "bank",
+                "transfer"
+              ],
+              "query": [
+                {
+                  "key": "fromAccountId",
+                  "value": "{{fromAccountId}}"
+                },
+                {
+                  "key": "toAccountId",
+                  "value": "{{toAccountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "-50"
+                }
+              ]
+            },
+            "description": "Attempts a transfer of a negative amount. Expected to be rejected (4xx) and not report success."
+          },
+          "response": []
+        },
+        {
+          "name": "Transfer - Above Balance",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const balance = parseFloat(pm.collectionVariables.get(\"fromBalance\"));",
+                  "pm.variables.set(\"aboveBalanceAmount\", (balance + 1000).toFixed(2));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Transfer above balance is rejected (4xx)\", function () {",
+                  "    pm.expect(pm.response.code).to.be.within(400, 499);",
+                  "});",
+                  "pm.test(\"Body does not report success\", function () {",
+                  "    pm.expect(pm.response.text()).to.not.include(\"Successfully transferred\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/services_proxy/bank/transfer?fromAccountId={{fromAccountId}}&toAccountId={{toAccountId}}&amount={{aboveBalanceAmount}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services_proxy",
+                "bank",
+                "transfer"
+              ],
+              "query": [
+                {
+                  "key": "fromAccountId",
+                  "value": "{{fromAccountId}}"
+                },
+                {
+                  "key": "toAccountId",
+                  "value": "{{toAccountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "{{aboveBalanceAmount}}"
+                }
+              ]
+            },
+            "description": "Attempts to transfer more than the source account balance (balance + 1000). Expected to be rejected (4xx) and not report success."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "3 - Sama: Bill Pay",
+      "item": [
+        {
+          "name": "1 - Login (get customerId)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const c = pm.response.json();",
+                  "pm.test('Customer id returned', function () { pm.expect(c.id).to.be.a('number'); });",
+                  "pm.collectionVariables.set('customerId', c.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/login/{{username}}/{{password}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "login",
+                "{{username}}",
+                "{{password}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2 - Get customer accounts (get accountId and balance)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const accounts = pm.response.json();",
+                  "const list = Array.isArray(accounts) ? accounts : [accounts];",
+                  "pm.test('Customer has at least one account', function () { pm.expect(list.length).to.be.above(0); });",
+                  "pm.collectionVariables.set('accountId', list[0].id);",
+                  "pm.collectionVariables.set('balance', list[0].balance);",
+                  "console.log('accountId = ' + list[0].id + ' | balance = ' + list[0].balance);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/customers/{{customerId}}/accounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "customers",
+                "{{customerId}}",
+                "accounts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3 - Bill Pay SUCCESS (valid data)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const r = pm.response.json();",
+                  "pm.test('Payee name is correct', function () { pm.expect(r.payeeName).to.eql('Electric Company'); });",
+                  "pm.test('Amount is 10', function () { pm.expect(Number(r.amount)).to.eql(10); });",
+                  "pm.test('From account is correct', function () { pm.expect(String(r.accountId)).to.eql(String(pm.collectionVariables.get('accountId'))); });",
+                  "pm.test('Response time under 3 seconds', function () { pm.expect(pm.response.responseTime).to.be.below(3000); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Electric Company\",\n  \"address\": {\n    \"street\": \"12 Nile St\",\n    \"city\": \"Cairo\",\n    \"state\": \"CA\",\n    \"zipCode\": \"11511\"\n  },\n  \"phoneNumber\": \"0123456789\",\n  \"accountNumber\": 54321\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId={{accountId}}&amount=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4 - Verify balance decreased by 10",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const acc = pm.response.json();",
+                  "const oldBalance = Number(pm.collectionVariables.get('balance'));",
+                  "pm.test('Balance decreased by exactly 10', function () { pm.expect(Math.abs((oldBalance - acc.balance) - 10)).to.be.below(0.001); });",
+                  "pm.collectionVariables.set('balance', acc.balance);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{accountId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{accountId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5 - Bill Pay FAIL (insufficient balance)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const bal = Number(pm.collectionVariables.get('balance'));",
+                  "pm.collectionVariables.set('overAmount', (bal + 1000).toFixed(2));",
+                  "console.log('Trying to pay ' + (bal + 1000).toFixed(2) + ' with balance ' + bal);"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Payment is rejected (status 4xx or 5xx)', function () { pm.expect(pm.response.code).to.be.at.least(400); });",
+                  "pm.test('No payment confirmation returned', function () { pm.expect(pm.response.text()).to.not.include('payeeName'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Electric Company\",\n  \"address\": {\n    \"street\": \"12 Nile St\",\n    \"city\": \"Cairo\",\n    \"state\": \"CA\",\n    \"zipCode\": \"11511\"\n  },\n  \"phoneNumber\": \"0123456789\",\n  \"accountNumber\": 54321\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId={{accountId}}&amount={{overAmount}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "{{overAmount}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "6 - Bill Pay FAIL (wrong data: account does not exist)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Payment is rejected (status 4xx or 5xx)', function () { pm.expect(pm.response.code).to.be.at.least(400); });",
+                  "pm.test('Error message returned', function () { pm.expect(pm.response.text().length).to.be.above(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Electric Company\",\n  \"address\": {\n    \"street\": \"12 Nile St\",\n    \"city\": \"Cairo\",\n    \"state\": \"CA\",\n    \"zipCode\": \"11511\"\n  },\n  \"phoneNumber\": \"0123456789\",\n  \"accountNumber\": 54321\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId=99999999&amount=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "99999999"
+                },
+                {
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "7 - Bill Pay FAIL (wrong data: invalid amount abc)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Payment is rejected (status 4xx or 5xx)', function () { pm.expect(pm.response.code).to.be.at.least(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Electric Company\",\n  \"address\": {\n    \"street\": \"12 Nile St\",\n    \"city\": \"Cairo\",\n    \"state\": \"CA\",\n    \"zipCode\": \"11511\"\n  },\n  \"phoneNumber\": \"0123456789\",\n  \"accountNumber\": 54321\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId={{accountId}}&amount=abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "abc"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "8 - Bill Pay FAIL (wrong data: negative amount -5)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Payment is rejected (status 4xx or 5xx)', function () { pm.expect(pm.response.code).to.be.at.least(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Electric Company\",\n  \"address\": {\n    \"street\": \"12 Nile St\",\n    \"city\": \"Cairo\",\n    \"state\": \"CA\",\n    \"zipCode\": \"11511\"\n  },\n  \"phoneNumber\": \"0123456789\",\n  \"accountNumber\": 54321\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId={{accountId}}&amount=-5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "-5"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "9 - Bill Pay FAIL (wrong data: empty payee body)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Payment is rejected (status 4xx or 5xx)', function () { pm.expect(pm.response.code).to.be.at.least(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/billpay?accountId={{accountId}}&amount=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "billpay"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "4 - Alaa: Accounts",
+      "item": [
+        {
+          "name": "Get Accounts",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test(\"Response is a non-empty array of accounts\", function () {",
+                  "    pm.expect(pm.response.json()).to.be.an(\"array\").that.is.not.empty;",
+                  "});",
+                  "pm.test(\"Every account has id, customerId, type and balance\", function () {",
+                  "    pm.response.json().forEach(function (a) {",
+                  "        pm.expect(a).to.have.property(\"id\");",
+                  "        pm.expect(a).to.have.property(\"customerId\");",
+                  "        pm.expect(a).to.have.property(\"type\");",
+                  "        pm.expect(a).to.have.property(\"balance\");",
+                  "    });",
+                  "});",
+                  "pm.test(\"All accounts belong to the requested customer\", function () {",
+                  "    const customerId = Number(pm.collectionVariables.get(\"customerId\"));",
+                  "    pm.response.json().forEach(function (a) {",
+                  "        pm.expect(a.customerId).to.eql(customerId);",
+                  "    });",
+                  "});",
+                  "",
+                  "// store the first account (for details) and the richest account (to fund a new account)",
+                  "if (pm.response.code === 200) {",
+                  "    const accounts = pm.response.json();",
+                  "    const richest = accounts.slice().sort((a, b) => b.balance - a.balance)[0];",
+                  "    pm.collectionVariables.set(\"accountId\", String(accounts[0].id));",
+                  "    pm.collectionVariables.set(\"fromAccountId\", String(richest.id));",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/customers/{{customerId}}/accounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "customers",
+                "{{customerId}}",
+                "accounts"
+              ]
+            },
+            "description": "Lists all accounts of the customer. Saves accountId (first account) and fromAccountId (highest balance) for the next requests."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Account Details",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test(\"Returned account is the one requested\", function () {",
+                  "    const account = pm.response.json();",
+                  "    pm.expect(String(account.id)).to.eql(pm.collectionVariables.get(\"accountId\"));",
+                  "});",
+                  "pm.test(\"Account has customerId, a valid type and a numeric balance\", function () {",
+                  "    const account = pm.response.json();",
+                  "    pm.expect(account).to.have.property(\"customerId\");",
+                  "    pm.expect([\"CHECKING\", \"SAVINGS\", \"LOAN\"]).to.include(account.type);",
+                  "    pm.expect(account.balance).to.be.a(\"number\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{accountId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{accountId}}"
+              ]
+            },
+            "description": "Gets one account by id (accountId comes from Get Accounts)."
+          },
+          "response": []
+        },
+        {
+          "name": "Create Account",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test(\"A new SAVINGS account was created for the customer\", function () {",
+                  "    const account = pm.response.json();",
+                  "    pm.expect(account.id).to.be.a(\"number\");",
+                  "    pm.expect(Number(account.customerId)).to.eql(Number(pm.collectionVariables.get(\"customerId\")));",
+                  "    pm.expect(account.type).to.eql(\"SAVINGS\");",
+                  "});",
+                  "",
+                  "if (pm.response.code === 200) {",
+                  "    pm.collectionVariables.set(\"newAccountId\", String(pm.response.json().id));",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/createAccount?customerId={{customerId}}&newAccountType=1&fromAccountId={{fromAccountId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "createAccount"
+              ],
+              "query": [
+                {
+                  "key": "customerId",
+                  "value": "{{customerId}}"
+                },
+                {
+                  "key": "newAccountType",
+                  "value": "1"
+                },
+                {
+                  "key": "fromAccountId",
+                  "value": "{{fromAccountId}}"
+                }
+              ]
+            },
+            "description": "Opens a new SAVINGS account (newAccountType=1) funded from fromAccountId. The source account must have enough balance for the minimum deposit."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Account Transactions",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test(\"Response is a non-empty array of transactions\", function () {",
+                  "    pm.expect(pm.response.json()).to.be.an(\"array\").that.is.not.empty;",
+                  "});",
+                  "pm.test(\"Every transaction has the expected fields and belongs to the account\", function () {",
+                  "    pm.response.json().forEach(function (t) {",
+                  "        pm.expect(t).to.have.property(\"id\");",
+                  "        pm.expect(t).to.have.property(\"accountId\");",
+                  "        pm.expect(t).to.have.property(\"date\");",
+                  "        pm.expect(t).to.have.property(\"amount\");",
+                  "        pm.expect(t).to.have.property(\"description\");",
+                  "        pm.expect([\"Credit\", \"Debit\"]).to.include(t.type);",
+                  "        pm.expect(String(t.accountId)).to.eql(pm.collectionVariables.get(\"fromAccountId\"));",
+                  "    });",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{fromAccountId}}/transactions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{fromAccountId}}",
+                "transactions"
+              ]
+            },
+            "description": "Lists the transactions of the funding account. Runs after Create Account, so it also contains the transfer for the new account."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Account Details - Invalid ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Unknown account is rejected (4xx)\", function () {",
+                  "    pm.expect(pm.response.code).to.be.within(400, 499);",
+                  "});",
+                  "pm.test(\"Body does not return an account\", function () {",
+                  "    pm.expect(pm.response.text()).to.not.include(\"\\\"balance\\\"\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/0",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "0"
+              ]
+            },
+            "description": "Asks for an account id that does not exist. Expected to be rejected with a 4xx status."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "5 - Loan Requests",
+      "item": [
+        {
+          "name": "Loan request - approved",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Loan is approved', function () { pm.expect(pm.response.json().approved).to.eql(true); });",
+                  "pm.test('Response has a loan provider name', function () { pm.expect(pm.response.json().loanProviderName).to.be.a('string'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/requestLoan?customerId={{customerId}}&amount=500&downPayment=50&fromAccountId={{fromAccountId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "requestLoan"
+              ],
+              "query": [
+                {
+                  "key": "customerId",
+                  "value": "{{customerId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "500"
+                },
+                {
+                  "key": "downPayment",
+                  "value": "50"
+                },
+                {
+                  "key": "fromAccountId",
+                  "value": "{{fromAccountId}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Loan request - rejected",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Loan is denied', function () { pm.expect(pm.response.json().approved).to.eql(false); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/requestLoan?customerId={{loanCustomerId}}&amount=1000000&downPayment=0&fromAccountId={{loanFromAccountId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "requestLoan"
+              ],
+              "query": [
+                {
+                  "key": "customerId",
+                  "value": "{{loanCustomerId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "1000000"
+                },
+                {
+                  "key": "downPayment",
+                  "value": "0"
+                },
+                {
+                  "key": "fromAccountId",
+                  "value": "{{loanFromAccountId}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "6 - Deposit and Withdraw",
+      "item": [
+        {
+          "name": "Deposit",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/deposit?accountId={{accountId}}&amount=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "deposit"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Deposits an amount into an account."
+          },
+          "response": []
+        },
+        {
+          "name": "Withdraw",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/withdraw?accountId={{accountId}}&amount=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "withdraw"
+              ],
+              "query": [
+                {
+                  "key": "accountId",
+                  "value": "{{accountId}}"
+                },
+                {
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Withdraws an amount from an account."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "7 - Transaction Search",
+      "item": [
+        {
+          "name": "Get Transaction By Id",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/transactions/14476",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "transactions",
+                "14476"
+              ]
+            },
+            "description": "Gets a transaction by its id. Replace 14476 with a valid transaction id."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Transactions By Amount",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{accountId}}/transactions/amount/10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{accountId}}",
+                "transactions",
+                "amount",
+                "10"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Transactions On Date",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{accountId}}/transactions/onDate/12-09-2026",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{accountId}}",
+                "transactions",
+                "onDate",
+                "12-09-2026"
+              ]
+            },
+            "description": "Date format is MM-dd-yyyy."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Transactions By Date Range",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/accounts/{{accountId}}/transactions/fromDate/01-01-2026/toDate/12-31-2026",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "accounts",
+                "{{accountId}}",
+                "transactions",
+                "fromDate",
+                "01-01-2026",
+                "toDate",
+                "12-31-2026"
+              ]
+            },
+            "description": "Date format is MM-dd-yyyy."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "8 - Customer Positions",
+      "item": [
+        {
+          "name": "Get Customer Positions",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/customers/{{customerId}}/positions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "customers",
+                "{{customerId}}",
+                "positions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Position By Id",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/positions/12345",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "positions",
+                "12345"
+              ]
+            },
+            "description": "Replace 1 with a valid position id."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "9 - Database Admin",
+      "item": [
+        {
+          "name": "Initialize DB",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200 or 204\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 204]);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/initializeDB",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "initializeDB"
+              ]
+            },
+            "description": "Resets the ParaBank database to its initial state."
+          },
+          "response": []
+        },
+        {
+          "name": "Clean DB",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200 or 204\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 204]);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/services/bank/cleanDB",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "services",
+                "bank",
+                "cleanDB"
+              ]
+            },
+            "description": "Deletes all data from the ParaBank database."
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://parabank.parasoft.com/parabank"
+    },
+    {
+      "key": "username",
+      "value": "john"
+    },
+    {
+      "key": "password",
+      "value": "demo"
+    },
+    {
+      "key": "customerId",
+      "value": "12212"
+    },
+    {
+      "key": "accountId",
+      "value": ""
+    },
+    {
+      "key": "fromAccountId",
+      "value": ""
+    },
+    {
+      "key": "toAccountId",
+      "value": ""
+    },
+    {
+      "key": "fromBalance",
+      "value": ""
+    },
+    {
+      "key": "balance",
+      "value": ""
+    },
+    {
+      "key": "overAmount",
+      "value": ""
+    },
+    {
+      "key": "newAccountId",
+      "value": ""
+    },
+    {
+      "key": "loanCustomerId",
+      "value": "12989"
+    },
+    {
+      "key": "loanFromAccountId",
+      "value": "14343"
+    }
+  ]
+}
